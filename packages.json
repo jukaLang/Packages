@@ -409,7 +409,7 @@
   {
     "name": "2048 (32Blit)",
     "author": "ArtemHarkusha",
-    "description": "2048, a 32Blit SDK game by ArtemHarkusha (ArtemHarkusha/2048), ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
+    "description": "Slide and merge numbered tiles. A game for the 32Blit SDK by ArtemHarkusha, ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
     "date": "2026-10-17",
     "version": "latest",
     "dependencies": [],
@@ -418,12 +418,13 @@
     "device": ["trimui_smart_pro", "trimui_brick"],
     "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-2048.png",
     "category": "32Blit Games",
-    "homepage": "https://github.com/joyrider3774/32blit_trimui"
+    "homepage": "https://github.com/joyrider3774/32blit_trimui",
+    "screenshots": ["https://raw.githubusercontent.com/joyrider3774/32blit_trimui/c50c05f82cbc839f3328fe6df5bc1c7435cc455e/screenshot/2048.png"]
   },
   {
     "name": "32Blox (32Blit)",
     "author": "ahnlak-blit32",
-    "description": "32Blox, a 32Blit SDK game by ahnlak-blit32 (ahnlak-blit32/32blox), ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
+    "description": "32Blox, a game for the 32Blit SDK by ahnlak-blit32, ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
     "date": "2026-10-17",
     "version": "latest",
     "dependencies": [],
@@ -432,12 +433,13 @@
     "device": ["trimui_smart_pro", "trimui_brick"],
     "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-32blox.png",
     "category": "32Blit Games",
-    "homepage": "https://github.com/joyrider3774/32blit_trimui"
+    "homepage": "https://github.com/joyrider3774/32blit_trimui",
+    "screenshots": ["https://raw.githubusercontent.com/joyrider3774/32blit_trimui/c50c05f82cbc839f3328fe6df5bc1c7435cc455e/screenshot/32blox.png"]
   },
   {
     "name": "4 in a Row (32Blit)",
     "author": "lummi01",
-    "description": "4 in a Row, a 32Blit SDK game by lummi01 (lummi01/32Blit-4_in_a_row), ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
+    "description": "Four-in-a-row for two players. A game for the 32Blit SDK by lummi01, ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
     "date": "2026-10-17",
     "version": "latest",
     "dependencies": [],
@@ -446,12 +448,13 @@
     "device": ["trimui_smart_pro", "trimui_brick"],
     "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-4inrow.png",
     "category": "32Blit Games",
-    "homepage": "https://github.com/joyrider3774/32blit_trimui"
+    "homepage": "https://github.com/joyrider3774/32blit_trimui",
+    "screenshots": ["https://raw.githubusercontent.com/joyrider3774/32blit_trimui/c50c05f82cbc839f3328fe6df5bc1c7435cc455e/screenshot/4inrow.png"]
   },
   {
     "name": "Jumpy Squirrel (32Blit)",
     "author": "ThePythonator",
-    "description": "Jumpy Squirrel, a 32Blit SDK game by ThePythonator (ThePythonator/Jumpy-Squirrel), ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
+    "description": "Jumpy Squirrel, a game for the 32Blit SDK by ThePythonator, ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
     "date": "2026-10-17",
     "version": "latest",
     "dependencies": [],
@@ -460,12 +463,13 @@
     "device": ["trimui_smart_pro", "trimui_brick"],
     "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-Jumpy-Squirrel.png",
     "category": "32Blit Games",
-    "homepage": "https://github.com/joyrider3774/32blit_trimui"
+    "homepage": "https://github.com/joyrider3774/32blit_trimui",
+    "screenshots": ["https://raw.githubusercontent.com/joyrider3774/32blit_trimui/c50c05f82cbc839f3328fe6df5bc1c7435cc455e/screenshot/Jumpy-Squirrel.png"]
   },
   {
     "name": "Ping (32Blit)",
     "author": "ThePythonator",
-    "description": "Ping, a 32Blit SDK game by ThePythonator (ThePythonator/Ping), ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
+    "description": "Pong-style paddle game. A game for the 32Blit SDK by ThePythonator, ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
     "date": "2026-10-17",
     "version": "latest",
     "dependencies": [],
@@ -474,12 +478,13 @@
     "device": ["trimui_smart_pro", "trimui_brick"],
     "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-Ping.png",
     "category": "32Blit Games",
-    "homepage": "https://github.com/joyrider3774/32blit_trimui"
+    "homepage": "https://github.com/joyrider3774/32blit_trimui",
+    "screenshots": ["https://raw.githubusercontent.com/joyrider3774/32blit_trimui/c50c05f82cbc839f3328fe6df5bc1c7435cc455e/screenshot/Ping.png"]
   },
   {
     "name": "Snake (32Blit)",
     "author": "lummi01",
-    "description": "Snake, a 32Blit SDK game by lummi01 (lummi01/32Blit-Snake), ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
+    "description": "Classic snake. A game for the 32Blit SDK by lummi01, ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
     "date": "2026-10-17",
     "version": "latest",
     "dependencies": [],
@@ -488,12 +493,13 @@
     "device": ["trimui_smart_pro", "trimui_brick"],
     "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-Snake.png",
     "category": "32Blit Games",
-    "homepage": "https://github.com/joyrider3774/32blit_trimui"
+    "homepage": "https://github.com/joyrider3774/32blit_trimui",
+    "screenshots": ["https://raw.githubusercontent.com/joyrider3774/32blit_trimui/c50c05f82cbc839f3328fe6df5bc1c7435cc455e/screenshot/Snake.png"]
   },
   {
     "name": "Solitaire (32Blit)",
     "author": "ThatOtherOtherBob",
-    "description": "Solitaire, a 32Blit SDK game by ThatOtherOtherBob (ThatOtherOtherBob/Solitaire), ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
+    "description": "Classic card solitaire. A game for the 32Blit SDK by ThatOtherOtherBob, ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
     "date": "2026-10-17",
     "version": "latest",
     "dependencies": [],
@@ -502,12 +508,13 @@
     "device": ["trimui_smart_pro", "trimui_brick"],
     "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-Solitaire.png",
     "category": "32Blit Games",
-    "homepage": "https://github.com/joyrider3774/32blit_trimui"
+    "homepage": "https://github.com/joyrider3774/32blit_trimui",
+    "screenshots": ["https://raw.githubusercontent.com/joyrider3774/32blit_trimui/c50c05f82cbc839f3328fe6df5bc1c7435cc455e/screenshot/Solitaire.png"]
   },
   {
     "name": "Super Square Bros (32Blit)",
     "author": "ThePythonator",
-    "description": "Super Square Bros, a 32Blit SDK game by ThePythonator (ThePythonator/Super-Square-Bros), ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
+    "description": "Super Square Bros, a game for the 32Blit SDK by ThePythonator, ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
     "date": "2026-10-17",
     "version": "latest",
     "dependencies": [],
@@ -516,12 +523,13 @@
     "device": ["trimui_smart_pro", "trimui_brick"],
     "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-Super-Square-Bros.png",
     "category": "32Blit Games",
-    "homepage": "https://github.com/joyrider3774/32blit_trimui"
+    "homepage": "https://github.com/joyrider3774/32blit_trimui",
+    "screenshots": ["https://raw.githubusercontent.com/joyrider3774/32blit_trimui/c50c05f82cbc839f3328fe6df5bc1c7435cc455e/screenshot/Super-Square-Bros.png"]
   },
   {
     "name": "Tower Defense (32Blit)",
     "author": "Blackhawk-TA",
-    "description": "Tower Defense, a 32Blit SDK game by Blackhawk-TA (Blackhawk-TA/TowerDefense), ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
+    "description": "Tower defense. A game for the 32Blit SDK by Blackhawk-TA, ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
     "date": "2026-10-17",
     "version": "latest",
     "dependencies": [],
@@ -530,12 +538,13 @@
     "device": ["trimui_smart_pro", "trimui_brick"],
     "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-TowerDefense.png",
     "category": "32Blit Games",
-    "homepage": "https://github.com/joyrider3774/32blit_trimui"
+    "homepage": "https://github.com/joyrider3774/32blit_trimui",
+    "screenshots": ["https://raw.githubusercontent.com/joyrider3774/32blit_trimui/c50c05f82cbc839f3328fe6df5bc1c7435cc455e/screenshot/TowerDefense.png"]
   },
   {
     "name": "Alien Attack (32Blit)",
     "author": "lummi01",
-    "description": "Alien Attack, a 32Blit SDK game by lummi01 (lummi01/32Blit-AlienAttack), ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
+    "description": "Alien Attack, a game for the 32Blit SDK by lummi01, ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
     "date": "2026-10-17",
     "version": "latest",
     "dependencies": [],
@@ -544,12 +553,13 @@
     "device": ["trimui_smart_pro", "trimui_brick"],
     "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-alienattack.png",
     "category": "32Blit Games",
-    "homepage": "https://github.com/joyrider3774/32blit_trimui"
+    "homepage": "https://github.com/joyrider3774/32blit_trimui",
+    "screenshots": ["https://raw.githubusercontent.com/joyrider3774/32blit_trimui/c50c05f82cbc839f3328fe6df5bc1c7435cc455e/screenshot/alienattack.png"]
   },
   {
     "name": "A-Maze (32Blit)",
     "author": "andreban",
-    "description": "A-Maze, a 32Blit SDK game by andreban (andreban/32blit-a-maze), ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
+    "description": "Maze game. A game for the 32Blit SDK by andreban, ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
     "date": "2026-10-17",
     "version": "latest",
     "dependencies": [],
@@ -558,12 +568,13 @@
     "device": ["trimui_smart_pro", "trimui_brick"],
     "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-amaze.png",
     "category": "32Blit Games",
-    "homepage": "https://github.com/joyrider3774/32blit_trimui"
+    "homepage": "https://github.com/joyrider3774/32blit_trimui",
+    "screenshots": ["https://raw.githubusercontent.com/joyrider3774/32blit_trimui/c50c05f82cbc839f3328fe6df5bc1c7435cc455e/screenshot/amaze.png"]
   },
   {
     "name": "Asteroids (32Blit)",
     "author": "lummi01",
-    "description": "Asteroids, a 32Blit SDK game by lummi01 (lummi01/32Blit-Asteroids), ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
+    "description": "Asteroids-style space shooter. A game for the 32Blit SDK by lummi01, ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
     "date": "2026-10-17",
     "version": "latest",
     "dependencies": [],
@@ -572,12 +583,13 @@
     "device": ["trimui_smart_pro", "trimui_brick"],
     "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-asteroids.png",
     "category": "32Blit Games",
-    "homepage": "https://github.com/joyrider3774/32blit_trimui"
+    "homepage": "https://github.com/joyrider3774/32blit_trimui",
+    "screenshots": ["https://raw.githubusercontent.com/joyrider3774/32blit_trimui/c50c05f82cbc839f3328fe6df5bc1c7435cc455e/screenshot/asteroids.png"]
   },
   {
-    "name": "Super Blit Kart (32Blit)",
+    "name": "Blit Kart (32Blit)",
     "author": "Daft-Freak",
-    "description": "Super Blit Kart, a 32Blit SDK game by Daft-Freak (Daft-Freak/super-blit-kart), ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
+    "description": "Blit Kart, a game for the 32Blit SDK by Daft-Freak, ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
     "date": "2026-10-17",
     "version": "latest",
     "dependencies": [],
@@ -586,12 +598,13 @@
     "device": ["trimui_smart_pro", "trimui_brick"],
     "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-blit-kart.png",
     "category": "32Blit Games",
-    "homepage": "https://github.com/joyrider3774/32blit_trimui"
+    "homepage": "https://github.com/joyrider3774/32blit_trimui",
+    "screenshots": ["https://raw.githubusercontent.com/joyrider3774/32blit_trimui/c50c05f82cbc839f3328fe6df5bc1c7435cc455e/screenshot/blit-kart.png"]
   },
   {
     "name": "Blit Racers (32Blit)",
     "author": "shane-powell",
-    "description": "Blit Racers, a 32Blit SDK game by shane-powell (shane-powell/blit-racers), ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
+    "description": "Blit Racers, a game for the 32Blit SDK by shane-powell, ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
     "date": "2026-10-17",
     "version": "latest",
     "dependencies": [],
@@ -600,12 +613,13 @@
     "device": ["trimui_smart_pro", "trimui_brick"],
     "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-blit-racers.png",
     "category": "32Blit Games",
-    "homepage": "https://github.com/joyrider3774/32blit_trimui"
+    "homepage": "https://github.com/joyrider3774/32blit_trimui",
+    "screenshots": ["https://raw.githubusercontent.com/joyrider3774/32blit_trimui/c50c05f82cbc839f3328fe6df5bc1c7435cc455e/screenshot/blit-racers.png"]
   },
   {
     "name": "Bounce (32Blit)",
     "author": "lummi01",
-    "description": "Bounce, a 32Blit SDK game by lummi01 (lummi01/32Blit-Bounce), ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
+    "description": "Bounce the ball and keep it in play. A game for the 32Blit SDK by lummi01, ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
     "date": "2026-10-17",
     "version": "latest",
     "dependencies": [],
@@ -614,12 +628,13 @@
     "device": ["trimui_smart_pro", "trimui_brick"],
     "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-bounce.png",
     "category": "32Blit Games",
-    "homepage": "https://github.com/joyrider3774/32blit_trimui"
+    "homepage": "https://github.com/joyrider3774/32blit_trimui",
+    "screenshots": ["https://raw.githubusercontent.com/joyrider3774/32blit_trimui/c50c05f82cbc839f3328fe6df5bc1c7435cc455e/screenshot/bounce.png"]
   },
   {
     "name": "Cannonhead (32Blit)",
     "author": "lummi01",
-    "description": "Cannonhead, a 32Blit SDK game by lummi01 (lummi01/32Blit-Cannonhead), ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
+    "description": "Two-player artillery duel. A game for the 32Blit SDK by lummi01, ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
     "date": "2026-10-17",
     "version": "latest",
     "dependencies": [],
@@ -628,12 +643,13 @@
     "device": ["trimui_smart_pro", "trimui_brick"],
     "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-cannonhead.png",
     "category": "32Blit Games",
-    "homepage": "https://github.com/joyrider3774/32blit_trimui"
+    "homepage": "https://github.com/joyrider3774/32blit_trimui",
+    "screenshots": ["https://raw.githubusercontent.com/joyrider3774/32blit_trimui/c50c05f82cbc839f3328fe6df5bc1c7435cc455e/screenshot/cannonhead.png"]
   },
   {
-    "name": "Save the Castle (32Blit)",
+    "name": "Castle (32Blit)",
     "author": "lummi01",
-    "description": "Save the Castle, a 32Blit SDK game by lummi01 (lummi01/32Blit-Save-the-Castle), ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
+    "description": "Castle, a game for the 32Blit SDK by lummi01, ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
     "date": "2026-10-17",
     "version": "latest",
     "dependencies": [],
@@ -642,12 +658,13 @@
     "device": ["trimui_smart_pro", "trimui_brick"],
     "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-castle.png",
     "category": "32Blit Games",
-    "homepage": "https://github.com/joyrider3774/32blit_trimui"
+    "homepage": "https://github.com/joyrider3774/32blit_trimui",
+    "screenshots": ["https://raw.githubusercontent.com/joyrider3774/32blit_trimui/c50c05f82cbc839f3328fe6df5bc1c7435cc455e/screenshot/castle.png"]
   },
   {
     "name": "Dino (32Blit)",
     "author": "lummi01",
-    "description": "Dino, a 32Blit SDK game by lummi01 (lummi01/32Blit-Dino), ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
+    "description": "Chrome-dino-style endless runner. A game for the 32Blit SDK by lummi01, ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
     "date": "2026-10-17",
     "version": "latest",
     "dependencies": [],
@@ -656,12 +673,13 @@
     "device": ["trimui_smart_pro", "trimui_brick"],
     "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-dino.png",
     "category": "32Blit Games",
-    "homepage": "https://github.com/joyrider3774/32blit_trimui"
+    "homepage": "https://github.com/joyrider3774/32blit_trimui",
+    "screenshots": ["https://raw.githubusercontent.com/joyrider3774/32blit_trimui/c50c05f82cbc839f3328fe6df5bc1c7435cc455e/screenshot/dino.png"]
   },
   {
     "name": "Dodgeem (32Blit)",
     "author": "lummi01",
-    "description": "Dodgeem, a 32Blit SDK game by lummi01 (lummi01/32Blit-Dodgeem), ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
+    "description": "Dodge'em maze arcade game. A game for the 32Blit SDK by lummi01, ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
     "date": "2026-10-17",
     "version": "latest",
     "dependencies": [],
@@ -670,12 +688,13 @@
     "device": ["trimui_smart_pro", "trimui_brick"],
     "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-dodgeem.png",
     "category": "32Blit Games",
-    "homepage": "https://github.com/joyrider3774/32blit_trimui"
+    "homepage": "https://github.com/joyrider3774/32blit_trimui",
+    "screenshots": ["https://raw.githubusercontent.com/joyrider3774/32blit_trimui/c50c05f82cbc839f3328fe6df5bc1c7435cc455e/screenshot/dodgeem.png"]
   },
   {
     "name": "Dots (32Blit)",
     "author": "Gadgetoid",
-    "description": "Dots, a 32Blit SDK game by Gadgetoid (Gadgetoid/32blit-dots), ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
+    "description": "Colour-dot matching puzzle. A game for the 32Blit SDK by Gadgetoid, ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
     "date": "2026-10-17",
     "version": "latest",
     "dependencies": [],
@@ -684,12 +703,13 @@
     "device": ["trimui_smart_pro", "trimui_brick"],
     "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-dots.png",
     "category": "32Blit Games",
-    "homepage": "https://github.com/joyrider3774/32blit_trimui"
+    "homepage": "https://github.com/joyrider3774/32blit_trimui",
+    "screenshots": ["https://raw.githubusercontent.com/joyrider3774/32blit_trimui/c50c05f82cbc839f3328fe6df5bc1c7435cc455e/screenshot/dots.png"]
   },
   {
     "name": "Fourblock Descent (32Blit)",
     "author": "Daft-Freak",
-    "description": "Fourblock Descent, a 32Blit SDK game by Daft-Freak (Daft-Freak/fourblock-descent), ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
+    "description": "Fourblock Descent, a game for the 32Blit SDK by Daft-Freak, ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
     "date": "2026-10-17",
     "version": "latest",
     "dependencies": [],
@@ -698,12 +718,13 @@
     "device": ["trimui_smart_pro", "trimui_brick"],
     "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-fourblock-descent.png",
     "category": "32Blit Games",
-    "homepage": "https://github.com/joyrider3774/32blit_trimui"
+    "homepage": "https://github.com/joyrider3774/32blit_trimui",
+    "screenshots": ["https://raw.githubusercontent.com/joyrider3774/32blit_trimui/c50c05f82cbc839f3328fe6df5bc1c7435cc455e/screenshot/fourblock-descent.png"]
   },
   {
     "name": "Game of Life (32Blit)",
     "author": "lummi01",
-    "description": "Game of Life, a 32Blit SDK game by lummi01 (lummi01/32Blit-game-of-life), ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
+    "description": "Conway's Game of Life. A game for the 32Blit SDK by lummi01, ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
     "date": "2026-10-17",
     "version": "latest",
     "dependencies": [],
@@ -712,12 +733,13 @@
     "device": ["trimui_smart_pro", "trimui_brick"],
     "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-gol.png",
     "category": "32Blit Games",
-    "homepage": "https://github.com/joyrider3774/32blit_trimui"
+    "homepage": "https://github.com/joyrider3774/32blit_trimui",
+    "screenshots": ["https://raw.githubusercontent.com/joyrider3774/32blit_trimui/c50c05f82cbc839f3328fe6df5bc1c7435cc455e/screenshot/gol.png"]
   },
   {
-    "name": "Pitfall Harry (32Blit)",
+    "name": "Harry (32Blit)",
     "author": "lummi01",
-    "description": "Pitfall Harry, a 32Blit SDK game by lummi01 (lummi01/32Blit-Pitfall-Harry), ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
+    "description": "Pitfall-style jungle platformer. A game for the 32Blit SDK by lummi01, ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
     "date": "2026-10-17",
     "version": "latest",
     "dependencies": [],
@@ -726,12 +748,13 @@
     "device": ["trimui_smart_pro", "trimui_brick"],
     "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-harry.png",
     "category": "32Blit Games",
-    "homepage": "https://github.com/joyrider3774/32blit_trimui"
+    "homepage": "https://github.com/joyrider3774/32blit_trimui",
+    "screenshots": ["https://raw.githubusercontent.com/joyrider3774/32blit_trimui/c50c05f82cbc839f3328fe6df5bc1c7435cc455e/screenshot/harry.png"]
   },
   {
     "name": "Indy 500 (32Blit)",
     "author": "lummi01",
-    "description": "Indy 500, a 32Blit SDK game by lummi01 (lummi01/32Blit-Indy500), ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
+    "description": "Top-down racing. A game for the 32Blit SDK by lummi01, ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
     "date": "2026-10-17",
     "version": "latest",
     "dependencies": [],
@@ -740,12 +763,13 @@
     "device": ["trimui_smart_pro", "trimui_brick"],
     "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-indy.png",
     "category": "32Blit Games",
-    "homepage": "https://github.com/joyrider3774/32blit_trimui"
+    "homepage": "https://github.com/joyrider3774/32blit_trimui",
+    "screenshots": ["https://raw.githubusercontent.com/joyrider3774/32blit_trimui/c50c05f82cbc839f3328fe6df5bc1c7435cc455e/screenshot/indy.png"]
   },
   {
     "name": "Invader (32Blit)",
     "author": "lummi01",
-    "description": "Invader, a 32Blit SDK game by lummi01 (lummi01/32Blit-Invader), ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
+    "description": "Space Invaders-style shooter. A game for the 32Blit SDK by lummi01, ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
     "date": "2026-10-17",
     "version": "latest",
     "dependencies": [],
@@ -754,12 +778,13 @@
     "device": ["trimui_smart_pro", "trimui_brick"],
     "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-invader.png",
     "category": "32Blit Games",
-    "homepage": "https://github.com/joyrider3774/32blit_trimui"
+    "homepage": "https://github.com/joyrider3774/32blit_trimui",
+    "screenshots": ["https://raw.githubusercontent.com/joyrider3774/32blit_trimui/c50c05f82cbc839f3328fe6df5bc1c7435cc455e/screenshot/invader.png"]
   },
   {
     "name": "Jetpac (32Blit)",
     "author": "mikerr",
-    "description": "Jetpac, a 32Blit SDK game by mikerr (mikerr/32blit-games), ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
+    "description": "Jetpac-style arcade game. A game for the 32Blit SDK by mikerr, ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
     "date": "2026-10-17",
     "version": "latest",
     "dependencies": [],
@@ -768,12 +793,13 @@
     "device": ["trimui_smart_pro", "trimui_brick"],
     "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-jetpac.png",
     "category": "32Blit Games",
-    "homepage": "https://github.com/joyrider3774/32blit_trimui"
+    "homepage": "https://github.com/joyrider3774/32blit_trimui",
+    "screenshots": ["https://raw.githubusercontent.com/joyrider3774/32blit_trimui/c50c05f82cbc839f3328fe6df5bc1c7435cc455e/screenshot/jetpac.png"]
   },
   {
     "name": "Match 3 (32Blit)",
     "author": "deckerego",
-    "description": "Match 3, a 32Blit SDK game by deckerego (deckerego/picosystem-demo), ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
+    "description": "Match-three puzzle. A game for the 32Blit SDK by deckerego, ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
     "date": "2026-10-17",
     "version": "latest",
     "dependencies": [],
@@ -782,12 +808,13 @@
     "device": ["trimui_smart_pro", "trimui_brick"],
     "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-match3.png",
     "category": "32Blit Games",
-    "homepage": "https://github.com/joyrider3774/32blit_trimui"
+    "homepage": "https://github.com/joyrider3774/32blit_trimui",
+    "screenshots": ["https://raw.githubusercontent.com/joyrider3774/32blit_trimui/c50c05f82cbc839f3328fe6df5bc1c7435cc455e/screenshot/match3.png"]
   },
   {
     "name": "Minesweeper (32Blit)",
     "author": "ArtemHarkusha",
-    "description": "Minesweeper, a 32Blit SDK game by ArtemHarkusha (ArtemHarkusha/minesweeper), ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
+    "description": "Classic Minesweeper. A game for the 32Blit SDK by ArtemHarkusha, ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
     "date": "2026-10-17",
     "version": "latest",
     "dependencies": [],
@@ -796,12 +823,13 @@
     "device": ["trimui_smart_pro", "trimui_brick"],
     "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-minesweeper.png",
     "category": "32Blit Games",
-    "homepage": "https://github.com/joyrider3774/32blit_trimui"
+    "homepage": "https://github.com/joyrider3774/32blit_trimui",
+    "screenshots": ["https://raw.githubusercontent.com/joyrider3774/32blit_trimui/c50c05f82cbc839f3328fe6df5bc1c7435cc455e/screenshot/minesweeper.png"]
   },
   {
-    "name": "Missile Command (32Blit)",
+    "name": "Missile (32Blit)",
     "author": "lummi01",
-    "description": "Missile Command, a 32Blit SDK game by lummi01 (lummi01/32Blit-MissileCommand), ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
+    "description": "Missile Command-style defense. A game for the 32Blit SDK by lummi01, ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
     "date": "2026-10-17",
     "version": "latest",
     "dependencies": [],
@@ -810,12 +838,13 @@
     "device": ["trimui_smart_pro", "trimui_brick"],
     "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-missile.png",
     "category": "32Blit Games",
-    "homepage": "https://github.com/joyrider3774/32blit_trimui"
+    "homepage": "https://github.com/joyrider3774/32blit_trimui",
+    "screenshots": ["https://raw.githubusercontent.com/joyrider3774/32blit_trimui/c50c05f82cbc839f3328fe6df5bc1c7435cc455e/screenshot/missile.png"]
   },
   {
     "name": "Rocks and Diamonds (32Blit)",
     "author": "32blit",
-    "description": "Rocks and Diamonds, a 32Blit SDK game by 32blit (32blit/rocks-and-diamonds), ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
+    "description": "Rocks and Diamonds, a game for the 32Blit SDK by 32blit, ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
     "date": "2026-10-17",
     "version": "latest",
     "dependencies": [],
@@ -824,12 +853,13 @@
     "device": ["trimui_smart_pro", "trimui_brick"],
     "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-rocks-and-diamonds.png",
     "category": "32Blit Games",
-    "homepage": "https://github.com/joyrider3774/32blit_trimui"
+    "homepage": "https://github.com/joyrider3774/32blit_trimui",
+    "screenshots": ["https://raw.githubusercontent.com/joyrider3774/32blit_trimui/c50c05f82cbc839f3328fe6df5bc1c7435cc455e/screenshot/rocks-and-diamonds.png"]
   },
   {
     "name": "Simon Says (32Blit)",
     "author": "lummi01",
-    "description": "Simon Says, a 32Blit SDK game by lummi01 (lummi01/32Blit-SimonSays), ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
+    "description": "Repeat the growing colour sequence. A game for the 32Blit SDK by lummi01, ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
     "date": "2026-10-17",
     "version": "latest",
     "dependencies": [],
@@ -838,12 +868,13 @@
     "device": ["trimui_smart_pro", "trimui_brick"],
     "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-simon.png",
     "category": "32Blit Games",
-    "homepage": "https://github.com/joyrider3774/32blit_trimui"
+    "homepage": "https://github.com/joyrider3774/32blit_trimui",
+    "screenshots": ["https://raw.githubusercontent.com/joyrider3774/32blit_trimui/c50c05f82cbc839f3328fe6df5bc1c7435cc455e/screenshot/simon.png"]
   },
   {
-    "name": "Snake Race (32Blit)",
+    "name": "Snake 2 (32Blit)",
     "author": "lummi01",
-    "description": "Snake Race, a 32Blit SDK game by lummi01 (lummi01/32Blit-SnakeRace), ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
+    "description": "A snake game. A game for the 32Blit SDK by lummi01, ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
     "date": "2026-10-17",
     "version": "latest",
     "dependencies": [],
@@ -852,12 +883,13 @@
     "device": ["trimui_smart_pro", "trimui_brick"],
     "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-snake2.png",
     "category": "32Blit Games",
-    "homepage": "https://github.com/joyrider3774/32blit_trimui"
+    "homepage": "https://github.com/joyrider3774/32blit_trimui",
+    "screenshots": ["https://raw.githubusercontent.com/joyrider3774/32blit_trimui/c50c05f82cbc839f3328fe6df5bc1c7435cc455e/screenshot/snake2.png"]
   },
   {
     "name": "Sokoblit (32Blit)",
     "author": "ahnlak-blit32",
-    "description": "Sokoblit, a 32Blit SDK game by ahnlak-blit32 (ahnlak-blit32/sokoblit), ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
+    "description": "Sokoban-style crate pushing puzzle. A game for the 32Blit SDK by ahnlak-blit32, ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
     "date": "2026-10-17",
     "version": "latest",
     "dependencies": [],
@@ -866,12 +898,13 @@
     "device": ["trimui_smart_pro", "trimui_brick"],
     "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-sokoblit.png",
     "category": "32Blit Games",
-    "homepage": "https://github.com/joyrider3774/32blit_trimui"
+    "homepage": "https://github.com/joyrider3774/32blit_trimui",
+    "screenshots": ["https://raw.githubusercontent.com/joyrider3774/32blit_trimui/c50c05f82cbc839f3328fe6df5bc1c7435cc455e/screenshot/sokoblit.png"]
   },
   {
     "name": "Tower (32Blit)",
     "author": "lummi01",
-    "description": "Tower, a 32Blit SDK game by lummi01 (lummi01/32Blit-Tower), ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
+    "description": "Stack the blocks as high as you can. A game for the 32Blit SDK by lummi01, ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
     "date": "2026-10-17",
     "version": "latest",
     "dependencies": [],
@@ -880,7 +913,8 @@
     "device": ["trimui_smart_pro", "trimui_brick"],
     "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-tower.png",
     "category": "32Blit Games",
-    "homepage": "https://github.com/joyrider3774/32blit_trimui"
+    "homepage": "https://github.com/joyrider3774/32blit_trimui",
+    "screenshots": ["https://raw.githubusercontent.com/joyrider3774/32blit_trimui/c50c05f82cbc839f3328fe6df5bc1c7435cc455e/screenshot/tower.png"]
   },
   {
     "name": "Blips (Brick)",

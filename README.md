@@ -29,6 +29,7 @@ Optional fields:
   Icons for the games below are copied from each game's own zip and hosted in this repository's [`icons/`](icons) folder, because those games' upstream repos don't ship a matching icon file.
 
 - **category** – The store shelf: `games`, `emulators`, `look`, `network`, `media`, `system` or `other`. Any other name creates a shelf of its own (e.g. `32Blit Games`). Without one the store guesses from the name and description.
+- **screenshots** – Up to three HTTPS links to pictures (1 MB at most each) shown on the package's detail screen.
 - **homepage** – Link to the project's page, shown on the package's detail screen.
 - **featured** – `true` to rotate the package through the store's hero banner. Keep it to a handful.
 - **sha256** and **size** – Lowercase SHA-256 and exact byte count of the download. The store checks the file against them before installing. Only use them for a download pinned to a release tag (`…/releases/download/<tag>/…`); a `releases/latest/download/…` link changes whenever the author publishes, which would make the check fail. Compute them with `sha256sum App.zip` and `stat -c %s App.zip`.
@@ -36,6 +37,10 @@ Optional fields:
 ### 📥 How a package installs
 
 Every `download` must be a **direct link to a `.zip` file** (a GitHub release asset such as `…/releases/download/v1.0/App.zip`, or `…/releases/latest/download/App.zip`). The store downloads that URL as-is and unpacks it into its own `packages/` folder, so a link to a repository or a release *page* installs nothing useful. The zip should contain the app folder (with `config.json` and `launch.sh`) either at its top level or under `Apps/`.
+
+### ✔️ Checking your change
+
+Run `python3 scripts/validate.py` before opening a pull request (add `--deep` to download and inspect every zip: valid archive, safe paths, an app folder with `config.json` and `launch.sh`, aarch64 binaries, and the `sha256`/`size` when listed). The same check runs on every pull request and weekly, so a link that goes dead is flagged.
 
 ### ✅ Example Entry
 
