@@ -9,7 +9,11 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/djware/TrimUITools/releases/download/Tools2/Random.zip",
     "device": ["trimui_smart_pro"],
-    "icon": "https://raw.githubusercontent.com/djware/TrimUITools/e5b75988dc31983e7da86263c465a7a09b2b52f7/Tools/Random/icon.png"
+    "icon": "https://raw.githubusercontent.com/djware/TrimUITools/e5b75988dc31983e7da86263c465a7a09b2b52f7/Tools/Random/icon.png",
+    "category": "games",
+    "homepage": "https://github.com/djware/TrimUITools",
+    "sha256": "79a4f5115f4d24bef67b7f389f8aebd508f1b8d0d79f299ba5928f9e3868dda4",
+    "size": 81586
   },
   {
     "name": "Max CPU",
@@ -21,7 +25,11 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/djware/TrimUITools/releases/download/Tools2/Max_CPU.zip",
     "device": ["trimui_smart_pro"],
-    "icon": "https://raw.githubusercontent.com/djware/TrimUITools/e5b75988dc31983e7da86263c465a7a09b2b52f7/Tools/Max_CPU/icon.png"
+    "icon": "https://raw.githubusercontent.com/djware/TrimUITools/e5b75988dc31983e7da86263c465a7a09b2b52f7/Tools/Max_CPU/icon.png",
+    "category": "system",
+    "homepage": "https://github.com/djware/TrimUITools",
+    "sha256": "f3c0ef0fb36a225d3c4d72a37479f7204c21fab89b465e48d51040bce937df33",
+    "size": 41271
   },
   {
     "name": "Reboot",
@@ -33,7 +41,11 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/djware/TrimUITools/releases/download/Tools2/Reboot.zip",
     "device": ["trimui_smart_pro"],
-    "icon": "https://raw.githubusercontent.com/djware/TrimUITools/e5b75988dc31983e7da86263c465a7a09b2b52f7/Tools/Reboot/icon.png"
+    "icon": "https://raw.githubusercontent.com/djware/TrimUITools/e5b75988dc31983e7da86263c465a7a09b2b52f7/Tools/Reboot/icon.png",
+    "category": "system",
+    "homepage": "https://github.com/djware/TrimUITools",
+    "sha256": "967228cbed6aca11e60368573e1c318b9bcdd80d3e0b75cf05362b7f628453ea",
+    "size": 47823
   },
   {
     "name": "Bootlogo Updater",
@@ -45,7 +57,11 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/djware/TrimUITools/releases/download/Tools2/BootLogo.zip",
     "device": ["trimui_smart_pro"],
-    "icon": "https://raw.githubusercontent.com/djware/TrimUITools/e5b75988dc31983e7da86263c465a7a09b2b52f7/Tools/BootLogo/icon.png"
+    "icon": "https://raw.githubusercontent.com/djware/TrimUITools/e5b75988dc31983e7da86263c465a7a09b2b52f7/Tools/BootLogo/icon.png",
+    "category": "look",
+    "homepage": "https://github.com/djware/TrimUITools",
+    "sha256": "30cacbcf560e1f8ad5ea0ff773fe56ddba72e16d764645031e17942d326b0b5d",
+    "size": 42598
   },
   {
     "name": "Config Backup & BGM Tools",
@@ -57,7 +73,11 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/SneakyTwitch/TrimUI-Apps/releases/download/v2.0/Tools.zip",
     "device": ["trimui_smart_pro"],
-    "icon": "https://raw.githubusercontent.com/SneakyTwitch/TrimUI-Apps/2b022b42b4982db106b4114c7363ae2a072479c9/Tools/Apps/BackupConfigFiles/BackupConfig.png"
+    "icon": "https://raw.githubusercontent.com/SneakyTwitch/TrimUI-Apps/2b022b42b4982db106b4114c7363ae2a072479c9/Tools/Apps/BackupConfigFiles/BackupConfig.png",
+    "category": "system",
+    "homepage": "https://github.com/SneakyTwitch/TrimUI-Apps",
+    "sha256": "c30d9c183c029ddba2388563824840a3986e5b85ef23b921c37ed9a20f186350",
+    "size": 2080382
   },
   {
     "name": "EmuDrop",
@@ -69,7 +89,12 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/ahmadteeb/EmuDrop/releases/download/v2.1.6/EmuDrop.zip",
     "device": ["trimui_smart_pro", "trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/ahmadteeb/EmuDrop/a1c4a5994ea0de14edd3210c191a22cf8b15dd7c/os/StockOS/EmuDrop/icon.png"
+    "icon": "https://raw.githubusercontent.com/ahmadteeb/EmuDrop/a1c4a5994ea0de14edd3210c191a22cf8b15dd7c/os/StockOS/EmuDrop/icon.png",
+    "category": "games",
+    "homepage": "https://github.com/ahmadteeb/EmuDrop",
+    "featured": true,
+    "sha256": "218b429e19cde3991200c812288e0a59eca239fabd5d7ab4b8ba80d13bf65c4a",
+    "size": 18006076
   },
   {
     "name": "DNS Changer",
@@ -81,7 +106,11 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/ahmadteeb/TSP_DNSChanger/releases/download/v1.0.0/DNSChanger.zip",
     "device": ["trimui_smart_pro", "trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/ahmadteeb/TSP_DNSChanger/363a8fde3a4cf80023ca48a4f26de36826100fb2/platform/Trimui%20Smart%20Pro/DNSChanger/icon.png"
+    "icon": "https://raw.githubusercontent.com/ahmadteeb/TSP_DNSChanger/363a8fde3a4cf80023ca48a4f26de36826100fb2/platform/Trimui%20Smart%20Pro/DNSChanger/icon.png",
+    "category": "network",
+    "homepage": "https://github.com/ahmadteeb/TSP_DNSChanger",
+    "sha256": "21f781a0d30a69e3e35323e57c36aaee08009df6b975b342b74a63ac70fb2211",
+    "size": 10047239
   },
   {
     "name": "BrickTools",
@@ -93,7 +122,12 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/hugorosario/BrickTools/releases/download/beta7/BrickTools_beta7.zip",
     "device": ["trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/hugorosario/BrickTools/3e20b67d3e21f82544a790cc5e5a0525249896b0/Apps/BrickTools/icon.png"
+    "icon": "https://raw.githubusercontent.com/hugorosario/BrickTools/3e20b67d3e21f82544a790cc5e5a0525249896b0/Apps/BrickTools/icon.png",
+    "category": "system",
+    "homepage": "https://github.com/hugorosario/BrickTools",
+    "featured": true,
+    "sha256": "47b302f5ff208d7846260992605a589250bba507be5df4abc4ce45dfb6b89b22",
+    "size": 32474634
   },
   {
     "name": "Grout",
@@ -105,7 +139,10 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/rommapp/grout/releases/latest/download/Grout-Trimui.zip",
     "device": ["trimui_smart_pro", "trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/rommapp/grout/0bb35c6060e7caa87fd8693c095b01474e8fc581/scripts/Trimui/grout.png"
+    "icon": "https://raw.githubusercontent.com/rommapp/grout/0bb35c6060e7caa87fd8693c095b01474e8fc581/scripts/Trimui/grout.png",
+    "category": "games",
+    "homepage": "https://github.com/rommapp/grout",
+    "featured": true
   },
   {
     "name": "Trimui Terminal",
@@ -117,7 +154,12 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/nlkcodenew/trimui-terminal/releases/download/v0.3.10/trimui-terminal-v0.3.10.zip",
     "device": ["trimui_brick_pro", "trimui_smart_pro_s"],
-    "icon": "https://raw.githubusercontent.com/nlkcodenew/trimui-terminal/90d80f470697d127b928b2d9118da7fbbfc7b67e/files/icon.png"
+    "icon": "https://raw.githubusercontent.com/nlkcodenew/trimui-terminal/90d80f470697d127b928b2d9118da7fbbfc7b67e/files/icon.png",
+    "category": "system",
+    "homepage": "https://github.com/nlkcodenew/trimui-terminal",
+    "featured": true,
+    "sha256": "c14f4fc3342e3ab86167d4243a9d0848f1ca8ab1c72961bc0725994c8c96c0f8",
+    "size": 707541
   },
   {
     "name": "Music Player",
@@ -129,7 +171,12 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/nlkcodenew/Music-Player/releases/download/v1.21.9/trimui-music-player-v1.21.9-universal.zip",
     "device": ["trimui_brick_pro"],
-    "icon": "https://raw.githubusercontent.com/nlkcodenew/Music-Player/ffa3711e898164292a489769b1e16c30d592e4c2/assets/icon.png"
+    "icon": "https://raw.githubusercontent.com/nlkcodenew/Music-Player/ffa3711e898164292a489769b1e16c30d592e4c2/assets/icon.png",
+    "category": "media",
+    "homepage": "https://github.com/nlkcodenew/Music-Player",
+    "featured": true,
+    "sha256": "2d64cb4ef44695d7429fa55a9420db9b2ee34b486ff1767870206f253c88ccc8",
+    "size": 46517628
   },
   {
     "name": "LED Control",
@@ -141,7 +188,11 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/ro8inmorgan/LedControl/releases/download/v3.2/LedControl.zip",
     "device": ["trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/ro8inmorgan/LedControl/1c2b413cd0025b08a3389298443ee3a531fa2e3b/icon.png"
+    "icon": "https://raw.githubusercontent.com/ro8inmorgan/LedControl/1c2b413cd0025b08a3389298443ee3a531fa2e3b/icon.png",
+    "category": "look",
+    "homepage": "https://github.com/ro8inmorgan/LedControl",
+    "sha256": "ffe931a405873ab908b5e1478382c40daa561aaee0eeb0b615e5aec9d1e34903",
+    "size": 118269
   },
   {
     "name": "Trimui Remote",
@@ -153,7 +204,11 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/nlkcodenew/trimui-remote/releases/download/v0.8.24/trimui-remote-v0.8.24.zip",
     "device": ["trimui_brick_pro", "trimui_smart_pro_s"],
-    "icon": "https://raw.githubusercontent.com/nlkcodenew/trimui-remote/dcdba2ecc5f431930008bb2ccfd9d794ec647bc8/files/icon.png"
+    "icon": "https://raw.githubusercontent.com/nlkcodenew/trimui-remote/dcdba2ecc5f431930008bb2ccfd9d794ec647bc8/files/icon.png",
+    "category": "network",
+    "homepage": "https://github.com/nlkcodenew/trimui-remote",
+    "sha256": "f44c39c12b6c805527caa98f3467400de57a09faa45402147e7d8706373318e3",
+    "size": 1487850
   },
   {
     "name": "Blips (Smart Pro)",
@@ -165,7 +220,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/trimui_smart_pro_games/releases/latest/download/blips.-.Trimui_Smart_Pro.zip",
     "device": ["trimui_smart_pro"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-blips.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-blips.png",
+    "category": "games",
+    "homepage": "https://github.com/joyrider3774/trimui_smart_pro_games"
   },
   {
     "name": "Blockdude (Smart Pro)",
@@ -177,7 +234,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/trimui_smart_pro_games/releases/latest/download/blockdude.-.Trimui_Smart_Pro.zip",
     "device": ["trimui_smart_pro"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-blockdude.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-blockdude.png",
+    "category": "games",
+    "homepage": "https://github.com/joyrider3774/trimui_smart_pro_games"
   },
   {
     "name": "cglpSDL2 (Smart Pro)",
@@ -189,7 +248,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/trimui_smart_pro_games/releases/latest/download/cglpsdl2.-.Trimui_Smart_Pro.zip",
     "device": ["trimui_smart_pro"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-cglpsdl2.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-cglpsdl2.png",
+    "category": "games",
+    "homepage": "https://github.com/joyrider3774/trimui_smart_pro_games"
   },
   {
     "name": "Checkers (Smart Pro)",
@@ -201,7 +262,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/trimui_smart_pro_games/releases/latest/download/checkers.-.Trimui_Smart_Pro.zip",
     "device": ["trimui_smart_pro"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-checkers.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-checkers.png",
+    "category": "games",
+    "homepage": "https://github.com/joyrider3774/trimui_smart_pro_games"
   },
   {
     "name": "Dynamate (Smart Pro)",
@@ -213,7 +276,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/trimui_smart_pro_games/releases/latest/download/dynamate.-.Trimui_Smart_Pro.zip",
     "device": ["trimui_smart_pro"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-dynamate.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-dynamate.png",
+    "category": "games",
+    "homepage": "https://github.com/joyrider3774/trimui_smart_pro_games"
   },
   {
     "name": "Formula 1 G&W (Smart Pro)",
@@ -225,7 +290,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/trimui_smart_pro_games/releases/latest/download/formula_1.-.Trimui_Smart_Pro.zip",
     "device": ["trimui_smart_pro"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-formula_1.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-formula_1.png",
+    "category": "games",
+    "homepage": "https://github.com/joyrider3774/trimui_smart_pro_games"
   },
   {
     "name": "Playdoban (Smart Pro)",
@@ -237,7 +304,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/trimui_smart_pro_games/releases/latest/download/playdoban.-.Trimui_Smart_Pro.zip",
     "device": ["trimui_smart_pro"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-playdoban.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-playdoban.png",
+    "category": "games",
+    "homepage": "https://github.com/joyrider3774/trimui_smart_pro_games"
   },
   {
     "name": "Puztrix (Smart Pro)",
@@ -249,7 +318,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/trimui_smart_pro_games/releases/latest/download/puztrix.-.Trimui_Smart_Pro.zip",
     "device": ["trimui_smart_pro"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-puztrix.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-puztrix.png",
+    "category": "games",
+    "homepage": "https://github.com/joyrider3774/trimui_smart_pro_games"
   },
   {
     "name": "Puzzle Land (Smart Pro)",
@@ -261,7 +332,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/trimui_smart_pro_games/releases/latest/download/puzzleland.-.Trimui_Smart_Pro.zip",
     "device": ["trimui_smart_pro"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-puzzleland.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-puzzleland.png",
+    "category": "games",
+    "homepage": "https://github.com/joyrider3774/trimui_smart_pro_games"
   },
   {
     "name": "Retrotime (Smart Pro)",
@@ -273,7 +346,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/trimui_smart_pro_games/releases/latest/download/retrotime.-.Trimui_Smart_Pro.zip",
     "device": ["trimui_smart_pro"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-retrotime.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-retrotime.png",
+    "category": "games",
+    "homepage": "https://github.com/joyrider3774/trimui_smart_pro_games"
   },
   {
     "name": "Rubido (Smart Pro)",
@@ -285,7 +360,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/trimui_smart_pro_games/releases/latest/download/rubido.-.Trimui_Smart_Pro.zip",
     "device": ["trimui_smart_pro"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-rubido.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-rubido.png",
+    "category": "games",
+    "homepage": "https://github.com/joyrider3774/trimui_smart_pro_games"
   },
   {
     "name": "Waternet (Smart Pro)",
@@ -297,7 +374,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/trimui_smart_pro_games/releases/latest/download/waternet.-.Trimui_Smart_Pro.zip",
     "device": ["trimui_smart_pro"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-waternet.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-waternet.png",
+    "category": "games",
+    "homepage": "https://github.com/joyrider3774/trimui_smart_pro_games"
   },
   {
     "name": "Worm (Smart Pro)",
@@ -309,7 +388,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/trimui_smart_pro_games/releases/latest/download/worm.-.Trimui_Smart_Pro.zip",
     "device": ["trimui_smart_pro"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-worm.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-worm.png",
+    "category": "games",
+    "homepage": "https://github.com/joyrider3774/trimui_smart_pro_games"
   },
   {
     "name": "Znax (Smart Pro)",
@@ -321,7 +402,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/trimui_smart_pro_games/releases/latest/download/znax.-.Trimui_Smart_Pro.zip",
     "device": ["trimui_smart_pro"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-znax.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-znax.png",
+    "category": "games",
+    "homepage": "https://github.com/joyrider3774/trimui_smart_pro_games"
   },
   {
     "name": "2048 (32Blit)",
@@ -333,7 +416,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/32blit_trimui/releases/latest/download/2048.-.32blit.-.AARCH64.-.Trimui.zip",
     "device": ["trimui_smart_pro", "trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-2048.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-2048.png",
+    "category": "32Blit Games",
+    "homepage": "https://github.com/joyrider3774/32blit_trimui"
   },
   {
     "name": "32Blox (32Blit)",
@@ -345,7 +430,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/32blit_trimui/releases/latest/download/32blox.-.32blit.-.AARCH64.-.Trimui.zip",
     "device": ["trimui_smart_pro", "trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-32blox.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-32blox.png",
+    "category": "32Blit Games",
+    "homepage": "https://github.com/joyrider3774/32blit_trimui"
   },
   {
     "name": "4 in a Row (32Blit)",
@@ -357,7 +444,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/32blit_trimui/releases/latest/download/4inrow.-.32blit.-.AARCH64.-.Trimui.zip",
     "device": ["trimui_smart_pro", "trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-4inrow.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-4inrow.png",
+    "category": "32Blit Games",
+    "homepage": "https://github.com/joyrider3774/32blit_trimui"
   },
   {
     "name": "Jumpy Squirrel (32Blit)",
@@ -369,7 +458,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/32blit_trimui/releases/latest/download/Jumpy-Squirrel.-.32blit.-.AARCH64.-.Trimui.zip",
     "device": ["trimui_smart_pro", "trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-Jumpy-Squirrel.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-Jumpy-Squirrel.png",
+    "category": "32Blit Games",
+    "homepage": "https://github.com/joyrider3774/32blit_trimui"
   },
   {
     "name": "Ping (32Blit)",
@@ -381,7 +472,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/32blit_trimui/releases/latest/download/Ping.-.32blit.-.AARCH64.-.Trimui.zip",
     "device": ["trimui_smart_pro", "trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-Ping.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-Ping.png",
+    "category": "32Blit Games",
+    "homepage": "https://github.com/joyrider3774/32blit_trimui"
   },
   {
     "name": "Snake (32Blit)",
@@ -393,7 +486,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/32blit_trimui/releases/latest/download/Snake.-.32blit.-.AARCH64.-.Trimui.zip",
     "device": ["trimui_smart_pro", "trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-Snake.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-Snake.png",
+    "category": "32Blit Games",
+    "homepage": "https://github.com/joyrider3774/32blit_trimui"
   },
   {
     "name": "Solitaire (32Blit)",
@@ -405,7 +500,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/32blit_trimui/releases/latest/download/Solitaire.-.32blit.-.AARCH64.-.Trimui.zip",
     "device": ["trimui_smart_pro", "trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-Solitaire.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-Solitaire.png",
+    "category": "32Blit Games",
+    "homepage": "https://github.com/joyrider3774/32blit_trimui"
   },
   {
     "name": "Super Square Bros (32Blit)",
@@ -417,7 +514,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/32blit_trimui/releases/latest/download/Super-Square-Bros.-.32blit.-.AARCH64.-.Trimui.zip",
     "device": ["trimui_smart_pro", "trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-Super-Square-Bros.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-Super-Square-Bros.png",
+    "category": "32Blit Games",
+    "homepage": "https://github.com/joyrider3774/32blit_trimui"
   },
   {
     "name": "Tower Defense (32Blit)",
@@ -429,7 +528,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/32blit_trimui/releases/latest/download/TowerDefense.-.32blit.-.AARCH64.-.Trimui.zip",
     "device": ["trimui_smart_pro", "trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-TowerDefense.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-TowerDefense.png",
+    "category": "32Blit Games",
+    "homepage": "https://github.com/joyrider3774/32blit_trimui"
   },
   {
     "name": "Alien Attack (32Blit)",
@@ -441,7 +542,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/32blit_trimui/releases/latest/download/alienattack.-.32blit.-.AARCH64.-.Trimui.zip",
     "device": ["trimui_smart_pro", "trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-alienattack.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-alienattack.png",
+    "category": "32Blit Games",
+    "homepage": "https://github.com/joyrider3774/32blit_trimui"
   },
   {
     "name": "A-Maze (32Blit)",
@@ -453,7 +556,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/32blit_trimui/releases/latest/download/amaze.-.32blit.-.AARCH64.-.Trimui.zip",
     "device": ["trimui_smart_pro", "trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-amaze.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-amaze.png",
+    "category": "32Blit Games",
+    "homepage": "https://github.com/joyrider3774/32blit_trimui"
   },
   {
     "name": "Asteroids (32Blit)",
@@ -465,7 +570,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/32blit_trimui/releases/latest/download/asteroids.-.32blit.-.AARCH64.-.Trimui.zip",
     "device": ["trimui_smart_pro", "trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-asteroids.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-asteroids.png",
+    "category": "32Blit Games",
+    "homepage": "https://github.com/joyrider3774/32blit_trimui"
   },
   {
     "name": "Super Blit Kart (32Blit)",
@@ -477,7 +584,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/32blit_trimui/releases/latest/download/blit-kart.-.32blit.-.AARCH64.-.Trimui.zip",
     "device": ["trimui_smart_pro", "trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-blit-kart.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-blit-kart.png",
+    "category": "32Blit Games",
+    "homepage": "https://github.com/joyrider3774/32blit_trimui"
   },
   {
     "name": "Blit Racers (32Blit)",
@@ -489,7 +598,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/32blit_trimui/releases/latest/download/blit-racers.-.32blit.-.AARCH64.-.Trimui.zip",
     "device": ["trimui_smart_pro", "trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-blit-racers.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-blit-racers.png",
+    "category": "32Blit Games",
+    "homepage": "https://github.com/joyrider3774/32blit_trimui"
   },
   {
     "name": "Bounce (32Blit)",
@@ -501,7 +612,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/32blit_trimui/releases/latest/download/bounce.-.32blit.-.AARCH64.-.Trimui.zip",
     "device": ["trimui_smart_pro", "trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-bounce.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-bounce.png",
+    "category": "32Blit Games",
+    "homepage": "https://github.com/joyrider3774/32blit_trimui"
   },
   {
     "name": "Cannonhead (32Blit)",
@@ -513,7 +626,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/32blit_trimui/releases/latest/download/cannonhead.-.32blit.-.AARCH64.-.Trimui.zip",
     "device": ["trimui_smart_pro", "trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-cannonhead.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-cannonhead.png",
+    "category": "32Blit Games",
+    "homepage": "https://github.com/joyrider3774/32blit_trimui"
   },
   {
     "name": "Save the Castle (32Blit)",
@@ -525,7 +640,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/32blit_trimui/releases/latest/download/castle.-.32blit.-.AARCH64.-.Trimui.zip",
     "device": ["trimui_smart_pro", "trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-castle.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-castle.png",
+    "category": "32Blit Games",
+    "homepage": "https://github.com/joyrider3774/32blit_trimui"
   },
   {
     "name": "Dino (32Blit)",
@@ -537,7 +654,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/32blit_trimui/releases/latest/download/dino.-.32blit.-.AARCH64.-.Trimui.zip",
     "device": ["trimui_smart_pro", "trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-dino.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-dino.png",
+    "category": "32Blit Games",
+    "homepage": "https://github.com/joyrider3774/32blit_trimui"
   },
   {
     "name": "Dodgeem (32Blit)",
@@ -549,7 +668,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/32blit_trimui/releases/latest/download/dodgeem.-.32blit.-.AARCH64.-.Trimui.zip",
     "device": ["trimui_smart_pro", "trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-dodgeem.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-dodgeem.png",
+    "category": "32Blit Games",
+    "homepage": "https://github.com/joyrider3774/32blit_trimui"
   },
   {
     "name": "Dots (32Blit)",
@@ -561,7 +682,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/32blit_trimui/releases/latest/download/dots.-.32blit.-.AARCH64.-.Trimui.zip",
     "device": ["trimui_smart_pro", "trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-dots.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-dots.png",
+    "category": "32Blit Games",
+    "homepage": "https://github.com/joyrider3774/32blit_trimui"
   },
   {
     "name": "Fourblock Descent (32Blit)",
@@ -573,7 +696,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/32blit_trimui/releases/latest/download/fourblock-descent.-.32blit.-.AARCH64.-.Trimui.zip",
     "device": ["trimui_smart_pro", "trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-fourblock-descent.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-fourblock-descent.png",
+    "category": "32Blit Games",
+    "homepage": "https://github.com/joyrider3774/32blit_trimui"
   },
   {
     "name": "Game of Life (32Blit)",
@@ -585,7 +710,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/32blit_trimui/releases/latest/download/gol.-.32blit.-.AARCH64.-.Trimui.zip",
     "device": ["trimui_smart_pro", "trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-gol.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-gol.png",
+    "category": "32Blit Games",
+    "homepage": "https://github.com/joyrider3774/32blit_trimui"
   },
   {
     "name": "Pitfall Harry (32Blit)",
@@ -597,7 +724,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/32blit_trimui/releases/latest/download/harry.-.32blit.-.AARCH64.-.Trimui.zip",
     "device": ["trimui_smart_pro", "trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-harry.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-harry.png",
+    "category": "32Blit Games",
+    "homepage": "https://github.com/joyrider3774/32blit_trimui"
   },
   {
     "name": "Indy 500 (32Blit)",
@@ -609,7 +738,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/32blit_trimui/releases/latest/download/indy.-.32blit.-.AARCH64.-.Trimui.zip",
     "device": ["trimui_smart_pro", "trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-indy.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-indy.png",
+    "category": "32Blit Games",
+    "homepage": "https://github.com/joyrider3774/32blit_trimui"
   },
   {
     "name": "Invader (32Blit)",
@@ -621,7 +752,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/32blit_trimui/releases/latest/download/invader.-.32blit.-.AARCH64.-.Trimui.zip",
     "device": ["trimui_smart_pro", "trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-invader.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-invader.png",
+    "category": "32Blit Games",
+    "homepage": "https://github.com/joyrider3774/32blit_trimui"
   },
   {
     "name": "Jetpac (32Blit)",
@@ -633,7 +766,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/32blit_trimui/releases/latest/download/jetpac.-.32blit.-.AARCH64.-.Trimui.zip",
     "device": ["trimui_smart_pro", "trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-jetpac.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-jetpac.png",
+    "category": "32Blit Games",
+    "homepage": "https://github.com/joyrider3774/32blit_trimui"
   },
   {
     "name": "Match 3 (32Blit)",
@@ -645,7 +780,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/32blit_trimui/releases/latest/download/match3.-.32blit.-.AARCH64.-.Trimui.zip",
     "device": ["trimui_smart_pro", "trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-match3.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-match3.png",
+    "category": "32Blit Games",
+    "homepage": "https://github.com/joyrider3774/32blit_trimui"
   },
   {
     "name": "Minesweeper (32Blit)",
@@ -657,7 +794,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/32blit_trimui/releases/latest/download/minesweeper.-.32blit.-.AARCH64.-.Trimui.zip",
     "device": ["trimui_smart_pro", "trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-minesweeper.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-minesweeper.png",
+    "category": "32Blit Games",
+    "homepage": "https://github.com/joyrider3774/32blit_trimui"
   },
   {
     "name": "Missile Command (32Blit)",
@@ -669,7 +808,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/32blit_trimui/releases/latest/download/missile.-.32blit.-.AARCH64.-.Trimui.zip",
     "device": ["trimui_smart_pro", "trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-missile.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-missile.png",
+    "category": "32Blit Games",
+    "homepage": "https://github.com/joyrider3774/32blit_trimui"
   },
   {
     "name": "Rocks and Diamonds (32Blit)",
@@ -681,7 +822,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/32blit_trimui/releases/latest/download/rocks-and-diamonds.-.32blit.-.AARCH64.-.Trimui.zip",
     "device": ["trimui_smart_pro", "trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-rocks-and-diamonds.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-rocks-and-diamonds.png",
+    "category": "32Blit Games",
+    "homepage": "https://github.com/joyrider3774/32blit_trimui"
   },
   {
     "name": "Simon Says (32Blit)",
@@ -693,7 +836,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/32blit_trimui/releases/latest/download/simon.-.32blit.-.AARCH64.-.Trimui.zip",
     "device": ["trimui_smart_pro", "trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-simon.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-simon.png",
+    "category": "32Blit Games",
+    "homepage": "https://github.com/joyrider3774/32blit_trimui"
   },
   {
     "name": "Snake Race (32Blit)",
@@ -705,7 +850,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/32blit_trimui/releases/latest/download/snake2.-.32blit.-.AARCH64.-.Trimui.zip",
     "device": ["trimui_smart_pro", "trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-snake2.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-snake2.png",
+    "category": "32Blit Games",
+    "homepage": "https://github.com/joyrider3774/32blit_trimui"
   },
   {
     "name": "Sokoblit (32Blit)",
@@ -717,7 +864,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/32blit_trimui/releases/latest/download/sokoblit.-.32blit.-.AARCH64.-.Trimui.zip",
     "device": ["trimui_smart_pro", "trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-sokoblit.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-sokoblit.png",
+    "category": "32Blit Games",
+    "homepage": "https://github.com/joyrider3774/32blit_trimui"
   },
   {
     "name": "Tower (32Blit)",
@@ -729,7 +878,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/32blit_trimui/releases/latest/download/tower.-.32blit.-.AARCH64.-.Trimui.zip",
     "device": ["trimui_smart_pro", "trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-tower.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-tower.png",
+    "category": "32Blit Games",
+    "homepage": "https://github.com/joyrider3774/32blit_trimui"
   },
   {
     "name": "Blips (Brick)",
@@ -741,7 +892,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/trimui_brick_games/releases/latest/download/blips.-.Trimui_Brick.zip",
     "device": ["trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-blips.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-blips.png",
+    "category": "games",
+    "homepage": "https://github.com/joyrider3774/trimui_brick_games"
   },
   {
     "name": "Blockdude (Brick)",
@@ -753,7 +906,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/trimui_brick_games/releases/latest/download/blockdude.-.Trimui_Brick.zip",
     "device": ["trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-blockdude.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-blockdude.png",
+    "category": "games",
+    "homepage": "https://github.com/joyrider3774/trimui_brick_games"
   },
   {
     "name": "cglpSDL2 (Brick)",
@@ -765,7 +920,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/trimui_brick_games/releases/latest/download/cglpsdl2.-.Trimui_Brick.zip",
     "device": ["trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-cglpsdl2.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-cglpsdl2.png",
+    "category": "games",
+    "homepage": "https://github.com/joyrider3774/trimui_brick_games"
   },
   {
     "name": "Checkers (Brick)",
@@ -777,7 +934,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/trimui_brick_games/releases/latest/download/checkers.-.Trimui_Brick.zip",
     "device": ["trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-checkers.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-checkers.png",
+    "category": "games",
+    "homepage": "https://github.com/joyrider3774/trimui_brick_games"
   },
   {
     "name": "Dynamate (Brick)",
@@ -789,7 +948,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/trimui_brick_games/releases/latest/download/dynamate.-.Trimui_Brick.zip",
     "device": ["trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-dynamate.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-dynamate.png",
+    "category": "games",
+    "homepage": "https://github.com/joyrider3774/trimui_brick_games"
   },
   {
     "name": "Formula 1 G&W (Brick)",
@@ -801,7 +962,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/trimui_brick_games/releases/latest/download/formula_1.-.Trimui_Brick.zip",
     "device": ["trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-formula_1.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-formula_1.png",
+    "category": "games",
+    "homepage": "https://github.com/joyrider3774/trimui_brick_games"
   },
   {
     "name": "Playdoban (Brick)",
@@ -813,7 +976,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/trimui_brick_games/releases/latest/download/playdoban.-.Trimui_Brick.zip",
     "device": ["trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-playdoban.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-playdoban.png",
+    "category": "games",
+    "homepage": "https://github.com/joyrider3774/trimui_brick_games"
   },
   {
     "name": "Puztrix (Brick)",
@@ -825,7 +990,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/trimui_brick_games/releases/latest/download/puztrix.-.Trimui_Brick.zip",
     "device": ["trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-puztrix.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-puztrix.png",
+    "category": "games",
+    "homepage": "https://github.com/joyrider3774/trimui_brick_games"
   },
   {
     "name": "Puzzle Land (Brick)",
@@ -837,7 +1004,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/trimui_brick_games/releases/latest/download/puzzleland.-.Trimui_Brick.zip",
     "device": ["trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-puzzleland.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-puzzleland.png",
+    "category": "games",
+    "homepage": "https://github.com/joyrider3774/trimui_brick_games"
   },
   {
     "name": "Retrotime (Brick)",
@@ -849,7 +1018,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/trimui_brick_games/releases/latest/download/retrotime.-.Trimui_Brick.zip",
     "device": ["trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-retrotime.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-retrotime.png",
+    "category": "games",
+    "homepage": "https://github.com/joyrider3774/trimui_brick_games"
   },
   {
     "name": "Rubido (Brick)",
@@ -861,7 +1032,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/trimui_brick_games/releases/latest/download/rubido.-.Trimui_Brick.zip",
     "device": ["trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-rubido.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-rubido.png",
+    "category": "games",
+    "homepage": "https://github.com/joyrider3774/trimui_brick_games"
   },
   {
     "name": "Waternet (Brick)",
@@ -873,7 +1046,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/trimui_brick_games/releases/latest/download/waternet.-.Trimui_Brick.zip",
     "device": ["trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-waternet.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-waternet.png",
+    "category": "games",
+    "homepage": "https://github.com/joyrider3774/trimui_brick_games"
   },
   {
     "name": "Worm (Brick)",
@@ -885,7 +1060,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/trimui_brick_games/releases/latest/download/worm.-.Trimui_Brick.zip",
     "device": ["trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-worm.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-worm.png",
+    "category": "games",
+    "homepage": "https://github.com/joyrider3774/trimui_brick_games"
   },
   {
     "name": "Znax (Brick)",
@@ -897,7 +1074,9 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/joyrider3774/trimui_brick_games/releases/latest/download/znax.-.Trimui_Brick.zip",
     "device": ["trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-znax.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-znax.png",
+    "category": "games",
+    "homepage": "https://github.com/joyrider3774/trimui_brick_games"
   },
   {
     "name": "Trimui GameSync",
@@ -909,7 +1088,11 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/nlkcodenew/Trimui-GameSync/releases/download/v0.3.1/Trimui-GameSync-v0.3.1.zip",
     "device": ["trimui_brick_pro", "trimui_smart_pro_s"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/gamesync.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/gamesync.png",
+    "category": "games",
+    "homepage": "https://github.com/nlkcodenew/Trimui-GameSync",
+    "sha256": "12beb70d5d45d2f9aabfbb784fb0e82c462fcf44cc2cec93b0876cdb9f2d4320",
+    "size": 2059093
   },
   {
     "name": "Calculator",
@@ -921,7 +1104,11 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/AleWiccan/TSP-Apps/releases/download/Release/Calculator.zip",
     "device": ["trimui_smart_pro"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/tsp-calculator.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/tsp-calculator.png",
+    "category": "system",
+    "homepage": "https://github.com/AleWiccan/TSP-Apps",
+    "sha256": "f229b1bb100ab157b72f0908e0c18511114b9c06a01fa8e94b10d7c06a68ad2c",
+    "size": 1215820
   },
   {
     "name": "FTP GUI",
@@ -933,7 +1120,12 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/AleWiccan/TSP-Apps/releases/download/ftpgui1/FTP-GUI.zip",
     "device": ["trimui_smart_pro"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/tsp-ftpgui.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/tsp-ftpgui.png",
+    "category": "network",
+    "homepage": "https://github.com/AleWiccan/TSP-Apps",
+    "featured": true,
+    "sha256": "ca071d1853a0ccb347a33f7d386fa309d7db98b47dd6bcd771b8cfad94e5f69b",
+    "size": 1233643
   },
   {
     "name": "Trimui Music",
@@ -945,7 +1137,12 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/AleWiccan/TSP-Apps/releases/download/musicplayer1/TrimuiMusic.zip",
     "device": ["trimui_smart_pro"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/tsp-music.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/tsp-music.png",
+    "category": "media",
+    "homepage": "https://github.com/AleWiccan/TSP-Apps",
+    "featured": true,
+    "sha256": "5a91c7b765d3e71419b84114e417248b266f8635c998f9d4f61bb2b4f5821c8d",
+    "size": 4786137
   },
   {
     "name": "Xbox Pad BT",
@@ -957,6 +1154,11 @@
     "mainfilename": "launch.sh",
     "download": "https://github.com/AleWiccan/TSP-Apps/releases/download/GamepadBT1.4/TrimuiXboxPad.zip",
     "device": ["trimui_smart_pro"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/tsp-xboxpad.png"
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/tsp-xboxpad.png",
+    "category": "network",
+    "homepage": "https://github.com/AleWiccan/TSP-Apps",
+    "featured": true,
+    "sha256": "0a177d4a203576d85fb5bb679be37e8be045c9812140d257d6a11ed7e4802134",
+    "size": 432130
   }
 ]
