@@ -21,3 +21,5 @@ jobs:
           python-version: "3.12"
       - name: Check every package (downloads and inspects each zip)
         run: python3 scripts/validate.py --deep
+      - name: Packages with a newer upstream release (informational)
+        run: python3 scripts/check_updates.py

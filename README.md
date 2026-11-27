@@ -32,7 +32,7 @@ Optional fields:
 - **screenshots** – Up to three HTTPS links to pictures (1 MB at most each) shown on the package's detail screen.
 - **homepage** – Link to the project's page, shown on the package's detail screen.
 - **featured** – `true` to rotate the package through the store's hero banner. Keep it to a handful.
-- **sha256** and **size** – Lowercase SHA-256 and exact byte count of the download. The store checks the file against them before installing. Only use them for a download pinned to a release tag (`…/releases/download/<tag>/…`); a `releases/latest/download/…` link changes whenever the author publishes, which would make the check fail. Compute them with `sha256sum App.zip` and `stat -c %s App.zip`.
+- **sha256** and **size** – Lowercase SHA-256 and exact byte count of the download. The store checks the file against them before installing. Every download here is pinned to a release tag, so each entry carries them. Only use them for a download pinned to a release tag (`…/releases/download/<tag>/…`); a `releases/latest/download/…` link changes whenever the author publishes, which would make the check fail. Compute them with `sha256sum App.zip` and `stat -c %s App.zip`. `python3 scripts/check_updates.py` lists packages whose upstream has a newer tag than the one pinned.
 
 ### 📥 How a package installs
 
