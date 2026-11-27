@@ -63,192 +63,158 @@ All removal requests will be reviewed by the maintainers before merging.
 
 ## 📋 Current Packages
 
-### djware — [TrimUITools](https://github.com/djware/TrimUITools)
+> Every download is a direct `.zip` link. Most apps target the TrimUI **stock OS**; the `device` field lists the hardware each one supports.
+
+### djware
 
 | Name | Description |
 |------|-------------|
-| **FTP** | Starts an on-demand FTP server; auto-times out after 5 min of inactivity. |
-| **FTP Enable** | Enables persistent FTP access at every boot (user: root / pass: root). Run again to disable. |
-| **Telnetd** | Installs a static telnetd binary and enables Telnet access on port 23 at every boot. |
-| **Random Game** | Picks a random emulator and matching ROM and launches it. |
-| **Max CPU** | Forces Performance CPU governor and keeps it active across resets and FN presses. |
-| **Reboot** | Quickly restarts the TrimUI Smart Pro from within the menu. |
-| **Mac Update** | Fixes Wi-Fi MAC address persistence across reboots (not needed on firmware ≥ 1.0.4 hotfix 20240414). |
-| **RainbowLEDs** | Cycles joystick and middle LEDs through a continuous rainbow effect. |
-| **LED Temp** | Colors LEDs to show CPU temperature in real time (green → red). |
-| **LED Batt** | Colors LEDs to show battery percentage in real time (green → red). |
-| **UDISK** | Formats the internal UDISK partition as FAT32 (~6 GB). **USE AT YOUR OWN RISK.** |
-| **Bootlogo Updater** | Replaces the startup boot image with a custom BMP file (max 1280×720, under 6 MB). |
+| **Random Game** | Picks a random emulator and a matching ROM from your SDCARD and launches it. Configurable base directories for Roms and Emus via script edit. |
+| **Max CPU** | Forces the device into Performance CPU governor mode and keeps it there even after resets or FN button presses. LEDs turn green on success. |
+| **Reboot** | A simple app to restart the TrimUI Smart Pro quickly and cleanly from within the menu. |
+| **Bootlogo Updater** | Replaces the startup boot image with a custom BMP file. Place a logo.bmp (max 1280x720, under 6 MB) on the root of SDCARD or UDISK and run this app to apply it. |
 
 ---
 
-### SneakyTwitch — [TrimUI-Apps](https://github.com/SneakyTwitch/TrimUI-Apps)
+### SneakyTwitch
 
 | Name | Description |
 |------|-------------|
-| **Config Backup & BGM Tools** | Four apps in one download: Backup Config Files, Restore Config Files (PPSSPP, DraStic and RetroArch settings), BGM Start/Stop and BGM Swap. |
+| **Config Backup & BGM Tools** | Four small apps in one download: Backup Config Files and Restore Config Files (PPSSPP, DraStic and RetroArch settings), BGM Start/Stop (toggle the active theme's background music) and BGM Swap (replace it with your own bgm.mp3 from the SD card root). Installing adds all four to Apps. |
 
 ---
 
 ### ahmadteeb
 
-| Name | Source | Description |
-|------|--------|-------------|
-| **EmuDrop** | [EmuDrop](https://github.com/ahmadteeb/EmuDrop) | Full-featured ROM downloader with a built-in screen scraper. Supports Stock OS, CrossMix-OS, and Knulli. Compatible with TrimUI Smart Pro and TrimUI Brick. |
-| **DNS Changer** | [TSP_DNSChanger](https://github.com/ahmadteeb/TSP_DNSChanger) | Changes DNS server settings on-device via a controller-friendly UI. Useful for improving connectivity or bypassing regional restrictions. |
+| Name | Description |
+|------|-------------|
+| **EmuDrop** | Feature-rich ROM downloader with built-in screen scraper for TrimUI Smart Pro and TrimUI Brick. Provides a sleek SDL2 controller-friendly interface to browse platforms and game libraries, search, download ROMs, and pull cover art from multiple sources. The release zip is the CrossMix-OS build; its launcher calls CrossMix's infoscreen helper for status messages, which are skipped where that helper is missing. |
+| **DNS Changer** | Changes the DNS server settings on the TrimUI Smart Pro and TrimUI Brick. Useful for improving connectivity, bypassing region restrictions, or using custom DNS resolvers. Built with Python and SDL2 for a controller-friendly on-device UI. Its launcher calls CrossMix's infoscreen helper for status messages; they are skipped where that helper is missing. |
 
 ---
 
-### hugorosario — [BrickTools](https://github.com/hugorosario/BrickTools)
+### hugorosario
 
 | Name | Description |
 |------|-------------|
-| **BrickTools** | Tools and system apps for the TrimUI Brick that match the stock theme: utilities, network, user interface, LED control and system menus, customizable through `menu.json`. Works on stock firmware and StockMix/CrossMix. |
+| **BrickTools** | Collection of tools and system apps for the TrimUI Brick, built to match the stock theme's assets and fonts. Menus for utilities, network, user interface, LED control and system settings, and you can add your own entries in menu.json. Works with stock firmware and StockMix/CrossMix. Extract the release zip to the root of the SD card. |
 
 ---
 
-### rommapp — [Grout](https://github.com/rommapp/grout)
+### rommapp
 
 | Name | Description |
 |------|-------------|
-| **Grout** | RomM client for retro handhelds. Browse your RomM library and download games to the device over Wi-Fi. Install the TrimUI stock OS build on the TrimUI Brick or Smart Pro. |
+| **Grout** | RomM client for retro handhelds. Connects to your RomM server over Wi-Fi so you can browse your library and download games straight to the device. Install on TrimUI stock OS by copying the Grout folder from the Grout-Trimui release zip into Apps. Tested on the TrimUI Brick and Smart Pro. |
 
 ---
 
 ### nlkcodenew
 
-| Name | Source | Description |
-|------|--------|-------------|
-| **Trimui-XiaoZhi** | [trimui-xiaozhi](https://github.com/nlkcodenew/trimui-xiaozhi) | Unofficial Xiaozhi voice assistant for the TrimUI Smart Pro S on stock OS, with chat history, settings and an optional web chat. |
-| **Trimui Terminal** | [trimui-terminal](https://github.com/nlkcodenew/trimui-terminal) | SDL2 terminal with a built-in Bluetooth gamepad survey tool. Brick Pro on stock OS is the primary target; Smart Pro S is not fully tested. |
-| **Trimui GameSync** | [Trimui-GameSync](https://github.com/nlkcodenew/Trimui-GameSync) | Game-library manager for the Brick Pro and Smart Pro S on stock OS; syncs the games on your card with link-shared Google Drive folders. |
-| **Music Player** | [Music-Player](https://github.com/nlkcodenew/Music-Player) | Self-contained music player for the TrimUI Brick Pro on stock OS, with Google Drive folders, playlists, synced lyrics and an equalizer. |
+| Name | Description |
+|------|-------------|
+| **Trimui Terminal** | SDL2 terminal (a fork of SimpleTerminal) for the TrimUI Brick Pro and Smart Pro S, with a built-in bt-survey tool that checks whether the device could act as a Bluetooth gamepad for iPad, iPhone or Android. Brick Pro on stock OS is the primary target; the Smart Pro S uses the same binary but is not fully tested. Checks for updates on launch. |
+| **Music Player** | Self-contained music player for the TrimUI Brick Pro on stock OS. Scans the SD card for WAV, MP3, OGG, FLAC and OPUS, and can browse and save tracks from shared Google Drive folders. Custom playlists, synced LRC lyrics, sleep timer, three-band equalizer, USB DAC and Bluetooth support. Bundles its own runtime and updates itself over verified TLS. |
+| **Trimui Remote** | SSH access (dropbear) for the TrimUI Brick Pro and Smart Pro S on stock OS, for debugging and file transfer from a PC over Wi-Fi. |
+| **Trimui GameSync** | Game-library manager for the TrimUI Brick Pro and Smart Pro S on stock OS. Browse the games on your card by system, add Google Drive folder links (a Drive API key is enough for link-shared folders), compare and sync them. Checks for updates on launch. |
 
 ---
 
-### ro8inmorgan — [LedControl](https://github.com/ro8inmorgan/LedControl)
+### ro8inmorgan
 
 | Name | Description |
 |------|-------------|
-| **LED Control** | Controls the TrimUI Brick's LEDs from the device. Works on stock OS, StockMix/CrossMix and MinUI; includes an uninstaller. |
+| **LED Control** | Controls the LEDs on the TrimUI Brick: L and R switch between lights, D-pad up/down picks a setting, left/right changes its value. Quit with B rather than the power button so the background LED process stops cleanly. Works on stock OS, StockMix/CrossMix and MinUI; includes LCRemove.pak to uninstall. |
 
 ---
 
-### pierceTee — [TrimuiLEDController](https://github.com/pierceTee/TrimuiLEDController)
+### joyrider3774
 
 | Name | Description |
 |------|-------------|
-| **Brick LED Controller** | Configures TrimUI Brick LED brightness, color and effects, plus the low-battery warning. Works on stock OS and MinUI. |
-
-### nlkcodenew — more
-
-| Name | Source | Description |
-|------|--------|-------------|
-| **Trimui Remote** | [trimui-remote](https://github.com/nlkcodenew/trimui-remote) | SSH (dropbear) access for the TrimUI Brick Pro and Smart Pro S on stock OS. |
+| **Blips (Smart Pro)** | Blips Playdate |
+| **Blockdude (Smart Pro)** | Blockdude Playdate |
+| **cglpSDL2 (Smart Pro)** | Crisp Games Library Portable |
+| **Checkers (Smart Pro)** | Checkers Playdate |
+| **Dynamate (Smart Pro)** | Dynamate Playdate |
+| **Formula 1 G&W (Smart Pro)** | Formula 1 Game & Watch Playdate |
+| **Playdoban (Smart Pro)** | Playdoban Playdate |
+| **Puztrix (Smart Pro)** | Puztrix Playdate |
+| **Puzzle Land (Smart Pro)** | Puzzle Land Playdate |
+| **Retrotime (Smart Pro)** | Retrotime |
+| **Rubido (Smart Pro)** | Rubido Playdate |
+| **Waternet (Smart Pro)** | Waternet Playdate |
+| **Worm (Smart Pro)** | Worm Playdate |
+| **Znax (Smart Pro)** | Znax |
+| **Blips (Brick)** | Blips Playdate |
+| **Blockdude (Brick)** | Blockdude Playdate |
+| **cglpSDL2 (Brick)** | Crisp Games Library Portable |
+| **Checkers (Brick)** | Checkers Playdate |
+| **Dynamate (Brick)** | Dynamate Playdate |
+| **Formula 1 G&W (Brick)** | Formula 1 Game & Watch Playdate |
+| **Playdoban (Brick)** | Playdoban Playdate |
+| **Puztrix (Brick)** | Puztrix Playdate |
+| **Puzzle Land (Brick)** | Puzzle Land Playdate |
+| **Retrotime (Brick)** | Retrotime |
+| **Rubido (Brick)** | Rubido Playdate |
+| **Waternet (Brick)** | Waternet Playdate |
+| **Worm (Brick)** | Worm Playdate |
+| **Znax (Brick)** | Znax |
 
 ---
 
-### joyrider3774 — [trimui_smart_pro_games](https://github.com/joyrider3774/trimui_smart_pro_games) and [trimui_brick_games](https://github.com/joyrider3774/trimui_brick_games)
-
-> ℹ️ Stock OS games, built separately for the TrimUI Smart Pro (1280×720) and the TrimUI Brick (1024×768). Pick the build that matches your device.
+### 32Blit games (ported by joyrider3774)
 
 | Name | Description |
 |------|-------------|
-| **Blips (Smart Pro)** | Blips Playdate. |
-| **Blockdude (Smart Pro)** | Blockdude Playdate. |
-| **cglpSDL2 (Smart Pro)** | Crisp Games Library Portable. |
-| **Checkers (Smart Pro)** | Checkers Playdate. |
-| **Dynamate (Smart Pro)** | Dynamate Playdate. |
-| **Formula 1 G&W (Smart Pro)** | Formula 1 Game & Watch Playdate. |
-| **MazeThingie (Smart Pro)** | Maze generator and player. |
-| **Playdoban (Smart Pro)** | Playdoban Playdate. |
-| **Puztrix (Smart Pro)** | Puztrix Playdate. |
-| **Puzzle Land (Smart Pro)** | Puzzle Land Playdate. |
-| **Retrotime (Smart Pro)** | Retrotime. |
-| **Rubido (Smart Pro)** | Rubido Playdate. |
-| **Waternet (Smart Pro)** | Waternet Playdate. |
-| **Worm (Smart Pro)** | Worm Playdate. |
-| **Znax (Smart Pro)** | Znax. |
-| **Blips (Brick)** | Blips Playdate. |
-| **Blockdude (Brick)** | Blockdude Playdate. |
-| **cglpSDL2 (Brick)** | Crisp Games Library Portable. |
-| **Checkers (Brick)** | Checkers Playdate. |
-| **Dynamate (Brick)** | Dynamate Playdate. |
-| **Formula 1 G&W (Brick)** | Formula 1 Game & Watch Playdate. |
-| **MazeThingie (Brick)** | Maze generator and player. |
-| **Playdoban (Brick)** | Playdoban Playdate. |
-| **Puztrix (Brick)** | Puztrix Playdate. |
-| **Puzzle Land (Brick)** | Puzzle Land Playdate. |
-| **Retrotime (Brick)** | Retrotime. |
-| **Rubido (Brick)** | Rubido Playdate. |
-| **Waternet (Brick)** | Waternet Playdate. |
-| **Worm (Brick)** | Worm Playdate. |
-| **Znax (Brick)** | Znax. |
+| **2048 (32Blit)** | 2048, a 32Blit SDK game by ArtemHarkusha (ArtemHarkusha/2048), ported to the TrimUI by joyrider3774. Extract the zip into Apps. |
+| **32Blox (32Blit)** | 32Blox, a 32Blit SDK game by ahnlak-blit32 (ahnlak-blit32/32blox), ported to the TrimUI by joyrider3774. Extract the zip into Apps. |
+| **4 in a Row (32Blit)** | 4 in a Row, a 32Blit SDK game by lummi01 (lummi01/32Blit-4_in_a_row), ported to the TrimUI by joyrider3774. Extract the zip into Apps. |
+| **Jumpy Squirrel (32Blit)** | Jumpy Squirrel, a 32Blit SDK game by ThePythonator (ThePythonator/Jumpy-Squirrel), ported to the TrimUI by joyrider3774. Extract the zip into Apps. |
+| **Ping (32Blit)** | Ping, a 32Blit SDK game by ThePythonator (ThePythonator/Ping), ported to the TrimUI by joyrider3774. Extract the zip into Apps. |
+| **Snake (32Blit)** | Snake, a 32Blit SDK game by lummi01 (lummi01/32Blit-Snake), ported to the TrimUI by joyrider3774. Extract the zip into Apps. |
+| **Solitaire (32Blit)** | Solitaire, a 32Blit SDK game by ThatOtherOtherBob (ThatOtherOtherBob/Solitaire), ported to the TrimUI by joyrider3774. Extract the zip into Apps. |
+| **Super Square Bros (32Blit)** | Super Square Bros, a 32Blit SDK game by ThePythonator (ThePythonator/Super-Square-Bros), ported to the TrimUI by joyrider3774. Extract the zip into Apps. |
+| **Tower Defense (32Blit)** | Tower Defense, a 32Blit SDK game by Blackhawk-TA (Blackhawk-TA/TowerDefense), ported to the TrimUI by joyrider3774. Extract the zip into Apps. |
+| **Alien Attack (32Blit)** | Alien Attack, a 32Blit SDK game by lummi01 (lummi01/32Blit-AlienAttack), ported to the TrimUI by joyrider3774. Extract the zip into Apps. |
+| **A-Maze (32Blit)** | A-Maze, a 32Blit SDK game by andreban (andreban/32blit-a-maze), ported to the TrimUI by joyrider3774. Extract the zip into Apps. |
+| **Asteroids (32Blit)** | Asteroids, a 32Blit SDK game by lummi01 (lummi01/32Blit-Asteroids), ported to the TrimUI by joyrider3774. Extract the zip into Apps. |
+| **Super Blit Kart (32Blit)** | Super Blit Kart, a 32Blit SDK game by Daft-Freak (Daft-Freak/super-blit-kart), ported to the TrimUI by joyrider3774. Extract the zip into Apps. |
+| **Blit Racers (32Blit)** | Blit Racers, a 32Blit SDK game by shane-powell (shane-powell/blit-racers), ported to the TrimUI by joyrider3774. Extract the zip into Apps. |
+| **Bounce (32Blit)** | Bounce, a 32Blit SDK game by lummi01 (lummi01/32Blit-Bounce), ported to the TrimUI by joyrider3774. Extract the zip into Apps. |
+| **Cannonhead (32Blit)** | Cannonhead, a 32Blit SDK game by lummi01 (lummi01/32Blit-Cannonhead), ported to the TrimUI by joyrider3774. Extract the zip into Apps. |
+| **Save the Castle (32Blit)** | Save the Castle, a 32Blit SDK game by lummi01 (lummi01/32Blit-Save-the-Castle), ported to the TrimUI by joyrider3774. Extract the zip into Apps. |
+| **Dino (32Blit)** | Dino, a 32Blit SDK game by lummi01 (lummi01/32Blit-Dino), ported to the TrimUI by joyrider3774. Extract the zip into Apps. |
+| **Dodgeem (32Blit)** | Dodgeem, a 32Blit SDK game by lummi01 (lummi01/32Blit-Dodgeem), ported to the TrimUI by joyrider3774. Extract the zip into Apps. |
+| **Dots (32Blit)** | Dots, a 32Blit SDK game by Gadgetoid (Gadgetoid/32blit-dots), ported to the TrimUI by joyrider3774. Extract the zip into Apps. |
+| **Fourblock Descent (32Blit)** | Fourblock Descent, a 32Blit SDK game by Daft-Freak (Daft-Freak/fourblock-descent), ported to the TrimUI by joyrider3774. Extract the zip into Apps. |
+| **Game of Life (32Blit)** | Game of Life, a 32Blit SDK game by lummi01 (lummi01/32Blit-game-of-life), ported to the TrimUI by joyrider3774. Extract the zip into Apps. |
+| **Pitfall Harry (32Blit)** | Pitfall Harry, a 32Blit SDK game by lummi01 (lummi01/32Blit-Pitfall-Harry), ported to the TrimUI by joyrider3774. Extract the zip into Apps. |
+| **Indy 500 (32Blit)** | Indy 500, a 32Blit SDK game by lummi01 (lummi01/32Blit-Indy500), ported to the TrimUI by joyrider3774. Extract the zip into Apps. |
+| **Invader (32Blit)** | Invader, a 32Blit SDK game by lummi01 (lummi01/32Blit-Invader), ported to the TrimUI by joyrider3774. Extract the zip into Apps. |
+| **Jetpac (32Blit)** | Jetpac, a 32Blit SDK game by mikerr (mikerr/32blit-games), ported to the TrimUI by joyrider3774. Extract the zip into Apps. |
+| **Match 3 (32Blit)** | Match 3, a 32Blit SDK game by deckerego (deckerego/picosystem-demo), ported to the TrimUI by joyrider3774. Extract the zip into Apps. |
+| **Minesweeper (32Blit)** | Minesweeper, a 32Blit SDK game by ArtemHarkusha (ArtemHarkusha/minesweeper), ported to the TrimUI by joyrider3774. Extract the zip into Apps. |
+| **Missile Command (32Blit)** | Missile Command, a 32Blit SDK game by lummi01 (lummi01/32Blit-MissileCommand), ported to the TrimUI by joyrider3774. Extract the zip into Apps. |
+| **Rocks and Diamonds (32Blit)** | Rocks and Diamonds, a 32Blit SDK game by 32blit (32blit/rocks-and-diamonds), ported to the TrimUI by joyrider3774. Extract the zip into Apps. |
+| **Simon Says (32Blit)** | Simon Says, a 32Blit SDK game by lummi01 (lummi01/32Blit-SimonSays), ported to the TrimUI by joyrider3774. Extract the zip into Apps. |
+| **Snake Race (32Blit)** | Snake Race, a 32Blit SDK game by lummi01 (lummi01/32Blit-SnakeRace), ported to the TrimUI by joyrider3774. Extract the zip into Apps. |
+| **Sokoblit (32Blit)** | Sokoblit, a 32Blit SDK game by ahnlak-blit32 (ahnlak-blit32/sokoblit), ported to the TrimUI by joyrider3774. Extract the zip into Apps. |
+| **Tower (32Blit)** | Tower, a 32Blit SDK game by lummi01 (lummi01/32Blit-Tower), ported to the TrimUI by joyrider3774. Extract the zip into Apps. |
 
 ---
 
-### 32Blit games — [32blit_trimui](https://github.com/joyrider3774/32blit_trimui)
+### AleWiccan
 
-> ℹ️ [32Blit SDK](https://github.com/32blit) games ported to the TrimUI by joyrider3774 (Smart Pro and Brick, stock OS). The original authors and repositories are listed below.
-
-| Name | Original author |
-|------|-----------------|
-| **2048 (32Blit)** | ArtemHarkusha |
-| **32Blox (32Blit)** | ahnlak-blit32 |
-| **4 in a Row (32Blit)** | lummi01 |
-| **Jumpy Squirrel (32Blit)** | ThePythonator |
-| **Ping (32Blit)** | ThePythonator |
-| **Snake (32Blit)** | lummi01 |
-| **Solitaire (32Blit)** | ThatOtherOtherBob |
-| **Super Square Bros (32Blit)** | ThePythonator |
-| **Tower Defense (32Blit)** | Blackhawk-TA |
-| **Alien Attack (32Blit)** | lummi01 |
-| **A-Maze (32Blit)** | andreban |
-| **Asteroids (32Blit)** | lummi01 |
-| **Super Blit Kart (32Blit)** | Daft-Freak |
-| **Blit Racers (32Blit)** | shane-powell |
-| **Bounce (32Blit)** | lummi01 |
-| **Cannonhead (32Blit)** | lummi01 |
-| **Car Sprint (32Blit)** | mikerr |
-| **Save the Castle (32Blit)** | lummi01 |
-| **Dino (32Blit)** | lummi01 |
-| **Dodgeem (32Blit)** | lummi01 |
-| **Dots (32Blit)** | Gadgetoid |
-| **Dune II (32Blit)** | mikerr |
-| **Fourblock Descent (32Blit)** | Daft-Freak |
-| **Geometry (32Blit)** | 32blit |
-| **Game of Life (32Blit)** | lummi01 |
-| **Pitfall Harry (32Blit)** | lummi01 |
-| **Indy 500 (32Blit)** | lummi01 |
-| **Invader (32Blit)** | lummi01 |
-| **Jetpac (32Blit)** | mikerr |
-| **Knight Lore (32Blit)** | mikerr |
-| **Match 3 (32Blit)** | deckerego |
-| **Minesweeper (32Blit)** | ArtemHarkusha |
-| **Missile Command (32Blit)** | lummi01 |
-| **Raycaster (32Blit)** | 32blit |
-| **Rocks and Diamonds (32Blit)** | 32blit |
-| **Scrolly Tile (32Blit)** | 32blit |
-| **Simon Says (32Blit)** | lummi01 |
-| **Snake Race (32Blit)** | lummi01 |
-| **Sokoblit (32Blit)** | ahnlak-blit32 |
-| **Tower (32Blit)** | lummi01 |
-| **Wakka Wakka (32Blit)** | mikerr |
-| **Willy (32Blit)** | mikerr |
+| Name | Description |
+|------|-------------|
+| **Calculator** | A simple on-screen calculator for the TrimUI Smart Pro, driven from the D-pad. Docs are in Spanish. |
+| **FTP GUI** | Shows the device's IP and starts or stops its FTP server from an on-screen menu, with a screen for setting the root password. The server keeps running after you leave the app. Docs are in Spanish. |
+| **Trimui Music** | Native music player for the TrimUI Smart Pro: MP3, FLAC, WAV, AAC/M4A, OGG/Opus and more, file browser, lyrics and a spectrum visualizer. Decoders are built in, so nothing else needs installing. Docs are in Spanish. |
+| **Xbox Pad BT** | Turns the TrimUI Smart Pro into a Bluetooth HID gamepad that pairs with a PC, Mac, Android or Linux device, with no Wi-Fi or PC software. It is a generic HID pad, not an XInput Xbox controller. Docs are in Spanish. |
 
 ---
 
 ## 🙏 Credits
 
-Thanks to all the community contributors who build and maintain these tools:
-
-- **djware** — foundational tools and LED utilities
-- **SneakyTwitch** — config backup/restore and BGM tools
-- **ahmadteeb** — EmuDrop and DNS Changer
-- **hugorosario** — BrickTools
-- **rommapp** — Grout
-- **nlkcodenew** — Trimui-XiaoZhi, Trimui Terminal, Music Player, Trimui Remote and Trimui GameSync
-- **ro8inmorgan** — LED Control
-- **pierceTee** — Brick LED Controller
-- **joyrider3774** — TrimUI Smart Pro games and the 32Blit TrimUI ports
-- **The 32Blit game authors** — ArtemHarkusha, ThePythonator, ahnlak-blit32, lummi01, Daft-Freak, mikerr, Gadgetoid, andreban, Blackhawk-TA, ThatOtherOtherBob, deckerego, shane-powell and the 32blit team
+Thanks to everyone who builds and maintains these tools, including **djware**, **SneakyTwitch**, **ahmadteeb**, **hugorosario**, **rommapp**, **nlkcodenew**, **ro8inmorgan**, **joyrider3774**, **AleWiccan**, and the 32Blit game authors credited in each game's source repository ([32blit_trimui](https://github.com/joyrider3774/32blit_trimui)).

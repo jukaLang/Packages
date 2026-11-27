@@ -1,41 +1,5 @@
 [
   {
-    "name": "FTP",
-    "author": "djware",
-    "description": "Starts an FTP server on the device. Run again to stop it. Automatically times out after 5 minutes of inactivity. Optionally modify the script to set a root password.",
-    "date": "2024-04-04",
-    "version": "1.0",
-    "dependencies": [],
-    "mainfilename": "launch.sh",
-    "download": "https://github.com/djware/TrimUITools/releases/download/Tools2/ftp.zip",
-    "device": ["trimui_smart_pro"],
-    "icon": "https://raw.githubusercontent.com/djware/TrimUITools/e5b75988dc31983e7da86263c465a7a09b2b52f7/Tools/ftp/icon.png"
-  },
-  {
-    "name": "FTP Enable",
-    "author": "djware",
-    "description": "Enables FTP at every boot by mounting /mnt/SDCARD. Run once to enable persistent FTP access (user: root, pass: root). Run again to disable the boot entry.",
-    "date": "2024-04-04",
-    "version": "3.0",
-    "dependencies": [],
-    "mainfilename": "launch.sh",
-    "download": "https://github.com/djware/TrimUITools/releases/download/Tools2/ftp_enablev3.zip",
-    "device": ["trimui_smart_pro"],
-    "icon": "https://raw.githubusercontent.com/djware/TrimUITools/e5b75988dc31983e7da86263c465a7a09b2b52f7/Tools/ftp_enable/icon.png"
-  },
-  {
-    "name": "Telnetd",
-    "author": "djware",
-    "description": "Installs a static telnetd binary and adds it to rc.local so the device is accessible via Telnet on port 23 at every boot. Sets root credentials to user: root, pass: root. Only needs to be run once.",
-    "date": "2024-04-04",
-    "version": "1.0",
-    "dependencies": [],
-    "mainfilename": "launch.sh",
-    "download": "https://github.com/djware/TrimUITools/releases/download/Tools2/Telnetd_v1.zip",
-    "device": ["trimui_smart_pro"],
-    "icon": "https://raw.githubusercontent.com/djware/TrimUITools/e5b75988dc31983e7da86263c465a7a09b2b52f7/Tools/Telnetd_v1/icon.png"
-  },
-  {
     "name": "Random Game",
     "author": "djware",
     "description": "Picks a random emulator and a matching ROM from your SDCARD and launches it. Configurable base directories for Roms and Emus via script edit.",
@@ -70,66 +34,6 @@
     "download": "https://github.com/djware/TrimUITools/releases/download/Tools2/Reboot.zip",
     "device": ["trimui_smart_pro"],
     "icon": "https://raw.githubusercontent.com/djware/TrimUITools/e5b75988dc31983e7da86263c465a7a09b2b52f7/Tools/Reboot/icon.png"
-  },
-  {
-    "name": "Mac Update",
-    "author": "djware",
-    "description": "Sets the device Wi-Fi MAC address to a static value to prevent connectivity issues across reboots. Not required on firmware 1.0.4 hotfix 20240414 or later.",
-    "date": "2024-04-04",
-    "version": "1.0",
-    "dependencies": [],
-    "mainfilename": "launch.sh",
-    "download": "https://github.com/djware/TrimUITools/releases/download/Tools2/mac_update.zip",
-    "device": ["trimui_smart_pro"],
-    "icon": "https://raw.githubusercontent.com/djware/TrimUITools/e5b75988dc31983e7da86263c465a7a09b2b52f7/Tools/mac_update/icon.png"
-  },
-  {
-    "name": "RainbowLEDs",
-    "author": "djware",
-    "description": "Cycles the joystick and middle LEDs through a full rainbow of colors in a continuous loop. Run the app again to stop the effect.",
-    "date": "2024-04-04",
-    "version": "2.0",
-    "dependencies": [],
-    "mainfilename": "launch.sh",
-    "download": "https://github.com/djware/TrimUITools/releases/download/Tools2/LED_Rainbowv2.zip",
-    "device": ["trimui_smart_pro"],
-    "icon": "https://raw.githubusercontent.com/djware/TrimUITools/e5b75988dc31983e7da86263c465a7a09b2b52f7/Tools/LED_Rainbow/icon.png"
-  },
-  {
-    "name": "LED Temp",
-    "author": "djware",
-    "description": "Colors the LEDs to indicate CPU temperature in real time: green (<40C) through red (>70C). Run the app again to stop the effect.",
-    "date": "2024-04-04",
-    "version": "2.0",
-    "dependencies": [],
-    "mainfilename": "launch.sh",
-    "download": "https://github.com/djware/TrimUITools/releases/download/Tools2/LED_tempv2.zip",
-    "device": ["trimui_smart_pro"],
-    "icon": "https://raw.githubusercontent.com/djware/TrimUITools/e5b75988dc31983e7da86263c465a7a09b2b52f7/Tools/LED_temp/icon.png"
-  },
-  {
-    "name": "LED Batt",
-    "author": "djware",
-    "description": "Colors the LEDs to indicate remaining battery percentage in real time: green (100-90%) through red (<20%). Run the app again to stop the effect.",
-    "date": "2024-04-04",
-    "version": "2.0",
-    "dependencies": [],
-    "mainfilename": "launch.sh",
-    "download": "https://github.com/djware/TrimUITools/releases/download/Tools2/LED_batv2.zip",
-    "device": ["trimui_smart_pro"],
-    "icon": "https://raw.githubusercontent.com/djware/TrimUITools/e5b75988dc31983e7da86263c465a7a09b2b52f7/Tools/LED_bat/icon.png"
-  },
-  {
-    "name": "UDISK",
-    "author": "djware",
-    "description": "Formats and unlocks the internal UDISK partition as FAT32, exposing ~6 GB of on-device storage for apps, emulators, and ROMs. Also replaces the stock usb_storage app to allow simultaneous SDCARD and UDISK USB mounting. USE AT YOUR OWN RISK — formats UDISK partition. Only needs to be run once.",
-    "date": "2024-04-04",
-    "version": "2.0",
-    "dependencies": [],
-    "mainfilename": "launch.sh",
-    "download": "https://github.com/djware/TrimUITools/releases/download/Tools2/UDISK_APPV2.zip",
-    "device": ["trimui_smart_pro"],
-    "icon": "https://raw.githubusercontent.com/djware/TrimUITools/e5b75988dc31983e7da86263c465a7a09b2b52f7/Tools/UDISK%20APP/Apps/UDISK/icon.png"
   },
   {
     "name": "Bootlogo Updater",
@@ -204,18 +108,6 @@
     "icon": "https://raw.githubusercontent.com/rommapp/grout/0bb35c6060e7caa87fd8693c095b01474e8fc581/scripts/Trimui/grout.png"
   },
   {
-    "name": "Trimui-XiaoZhi",
-    "author": "nlkcodenew",
-    "description": "Unofficial Xiaozhi voice assistant for the TrimUI Smart Pro S on stock OS (the repository also lists Brick Pro). Press A to talk and B to stop; includes chat history, a settings menu, device activation and an optional web chat interface. Checks for updates on launch (can be disabled with XIAOZHI_NO_OTA=1).",
-    "date": "2026-10-26",
-    "version": "0.2.4",
-    "dependencies": [],
-    "mainfilename": "launch.sh",
-    "download": "https://github.com/nlkcodenew/trimui-xiaozhi/releases/download/v0.2.4/trimui-xiaozhi-v0.2.4.zip",
-    "device": ["trimui_smart_pro_s", "trimui_brick_pro"],
-    "icon": "https://raw.githubusercontent.com/nlkcodenew/trimui-xiaozhi/0f621ea3eb50e1614527c3e75304083ecb9e17d0/icon.png"
-  },
-  {
     "name": "Trimui Terminal",
     "author": "nlkcodenew",
     "description": "SDL2 terminal (a fork of SimpleTerminal) for the TrimUI Brick Pro and Smart Pro S, with a built-in bt-survey tool that checks whether the device could act as a Bluetooth gamepad for iPad, iPhone or Android. Brick Pro on stock OS is the primary target; the Smart Pro S uses the same binary but is not fully tested. Checks for updates on launch.",
@@ -250,18 +142,6 @@
     "download": "https://github.com/ro8inmorgan/LedControl/releases/download/v3.2/LedControl.zip",
     "device": ["trimui_brick"],
     "icon": "https://raw.githubusercontent.com/ro8inmorgan/LedControl/1c2b413cd0025b08a3389298443ee3a531fa2e3b/icon.png"
-  },
-  {
-    "name": "Brick LED Controller",
-    "author": "pierceTee",
-    "description": "Configures the LEDs on the TrimUI Brick: brightness, color and effects, syncing LED colors, extended RGB colors, and the low-battery warning. Includes an uninstall option that removes its services and system files. Works on stock OS and MinUI.",
-    "date": "2025-01-17",
-    "version": "1.1",
-    "dependencies": [],
-    "mainfilename": "launch.sh",
-    "download": "https://github.com/pierceTee/TrimuiLEDController/releases/download/v1.1/LedController.zip",
-    "device": ["trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/pierceTee/TrimuiLEDController/0aa504374b5a7b7fa89c9a867b64b725c7799a9d/workspace/assets/images/icon.png"
   },
   {
     "name": "Trimui Remote",
@@ -346,18 +226,6 @@
     "download": "https://github.com/joyrider3774/trimui_smart_pro_games/releases/latest/download/formula_1.-.Trimui_Smart_Pro.zip",
     "device": ["trimui_smart_pro"],
     "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-formula_1.png"
-  },
-  {
-    "name": "MazeThingie (Smart Pro)",
-    "author": "joyrider3774",
-    "description": "Maze generator and player by joyrider3774, packaged for the TrimUI Smart Pro stock OS. Extract the zip into Apps.",
-    "date": "2025-12-18",
-    "version": "latest",
-    "dependencies": [],
-    "mainfilename": "launch.sh",
-    "download": "https://github.com/joyrider3774/trimui_smart_pro_games/releases/latest/download/mazethingie.-.Trimui_Smart_Pro.zip",
-    "device": ["trimui_smart_pro"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-mazethingie.png"
   },
   {
     "name": "Playdoban (Smart Pro)",
@@ -648,18 +516,6 @@
     "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-cannonhead.png"
   },
   {
-    "name": "Car Sprint (32Blit)",
-    "author": "mikerr",
-    "description": "Car Sprint, a 32Blit SDK game by mikerr (mikerr/32blit-games), ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
-    "date": "2026-10-17",
-    "version": "latest",
-    "dependencies": [],
-    "mainfilename": "launch.sh",
-    "download": "https://github.com/joyrider3774/32blit_trimui/releases/latest/download/carsprint.-.32blit.-.AARCH64.-.Trimui.zip",
-    "device": ["trimui_smart_pro", "trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-carsprint.png"
-  },
-  {
     "name": "Save the Castle (32Blit)",
     "author": "lummi01",
     "description": "Save the Castle, a 32Blit SDK game by lummi01 (lummi01/32Blit-Save-the-Castle), ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
@@ -708,18 +564,6 @@
     "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-dots.png"
   },
   {
-    "name": "Dune II (32Blit)",
-    "author": "mikerr",
-    "description": "Dune II, a 32Blit SDK game by mikerr (mikerr/32blit-games), ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
-    "date": "2026-10-17",
-    "version": "latest",
-    "dependencies": [],
-    "mainfilename": "launch.sh",
-    "download": "https://github.com/joyrider3774/32blit_trimui/releases/latest/download/dune2.-.32blit.-.AARCH64.-.Trimui.zip",
-    "device": ["trimui_smart_pro", "trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-dune2.png"
-  },
-  {
     "name": "Fourblock Descent (32Blit)",
     "author": "Daft-Freak",
     "description": "Fourblock Descent, a 32Blit SDK game by Daft-Freak (Daft-Freak/fourblock-descent), ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
@@ -730,18 +574,6 @@
     "download": "https://github.com/joyrider3774/32blit_trimui/releases/latest/download/fourblock-descent.-.32blit.-.AARCH64.-.Trimui.zip",
     "device": ["trimui_smart_pro", "trimui_brick"],
     "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-fourblock-descent.png"
-  },
-  {
-    "name": "Geometry (32Blit)",
-    "author": "32blit",
-    "description": "Geometry, a 32Blit SDK game by 32blit (32blit/32blit-examples), ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
-    "date": "2026-10-17",
-    "version": "latest",
-    "dependencies": [],
-    "mainfilename": "launch.sh",
-    "download": "https://github.com/joyrider3774/32blit_trimui/releases/latest/download/geometry.-.32blit.-.AARCH64.-.Trimui.zip",
-    "device": ["trimui_smart_pro", "trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-geometry.png"
   },
   {
     "name": "Game of Life (32Blit)",
@@ -804,18 +636,6 @@
     "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-jetpac.png"
   },
   {
-    "name": "Knight Lore (32Blit)",
-    "author": "mikerr",
-    "description": "Knight Lore, a 32Blit SDK game by mikerr (mikerr/32blit-games), ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
-    "date": "2026-10-17",
-    "version": "latest",
-    "dependencies": [],
-    "mainfilename": "launch.sh",
-    "download": "https://github.com/joyrider3774/32blit_trimui/releases/latest/download/knightlore.-.32blit.-.AARCH64.-.Trimui.zip",
-    "device": ["trimui_smart_pro", "trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-knightlore.png"
-  },
-  {
     "name": "Match 3 (32Blit)",
     "author": "deckerego",
     "description": "Match 3, a 32Blit SDK game by deckerego (deckerego/picosystem-demo), ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
@@ -852,18 +672,6 @@
     "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-missile.png"
   },
   {
-    "name": "Raycaster (32Blit)",
-    "author": "32blit",
-    "description": "Raycaster, a 32Blit SDK game by 32blit (32blit/32blit-examples), ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
-    "date": "2026-10-17",
-    "version": "latest",
-    "dependencies": [],
-    "mainfilename": "launch.sh",
-    "download": "https://github.com/joyrider3774/32blit_trimui/releases/latest/download/raycaster.-.32blit.-.AARCH64.-.Trimui.zip",
-    "device": ["trimui_smart_pro", "trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-raycaster.png"
-  },
-  {
     "name": "Rocks and Diamonds (32Blit)",
     "author": "32blit",
     "description": "Rocks and Diamonds, a 32Blit SDK game by 32blit (32blit/rocks-and-diamonds), ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
@@ -874,18 +682,6 @@
     "download": "https://github.com/joyrider3774/32blit_trimui/releases/latest/download/rocks-and-diamonds.-.32blit.-.AARCH64.-.Trimui.zip",
     "device": ["trimui_smart_pro", "trimui_brick"],
     "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-rocks-and-diamonds.png"
-  },
-  {
-    "name": "Scrolly Tile (32Blit)",
-    "author": "32blit",
-    "description": "Scrolly Tile, a 32Blit SDK game by 32blit (32blit/32blit-examples), ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
-    "date": "2026-10-17",
-    "version": "latest",
-    "dependencies": [],
-    "mainfilename": "launch.sh",
-    "download": "https://github.com/joyrider3774/32blit_trimui/releases/latest/download/scrolly-tile.-.32blit.-.AARCH64.-.Trimui.zip",
-    "device": ["trimui_smart_pro", "trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-scrolly-tile.png"
   },
   {
     "name": "Simon Says (32Blit)",
@@ -934,30 +730,6 @@
     "download": "https://github.com/joyrider3774/32blit_trimui/releases/latest/download/tower.-.32blit.-.AARCH64.-.Trimui.zip",
     "device": ["trimui_smart_pro", "trimui_brick"],
     "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-tower.png"
-  },
-  {
-    "name": "Wakka Wakka (32Blit)",
-    "author": "mikerr",
-    "description": "Wakka Wakka, a 32Blit SDK game by mikerr (mikerr/32blit-games), ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
-    "date": "2026-10-17",
-    "version": "latest",
-    "dependencies": [],
-    "mainfilename": "launch.sh",
-    "download": "https://github.com/joyrider3774/32blit_trimui/releases/latest/download/wakkawakka.-.32blit.-.AARCH64.-.Trimui.zip",
-    "device": ["trimui_smart_pro", "trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-wakkawakka.png"
-  },
-  {
-    "name": "Willy (32Blit)",
-    "author": "mikerr",
-    "description": "Willy, a 32Blit SDK game by mikerr (mikerr/32blit-games), ported to the TrimUI by joyrider3774. Extract the zip into Apps.",
-    "date": "2026-10-17",
-    "version": "latest",
-    "dependencies": [],
-    "mainfilename": "launch.sh",
-    "download": "https://github.com/joyrider3774/32blit_trimui/releases/latest/download/willy.-.32blit.-.AARCH64.-.Trimui.zip",
-    "device": ["trimui_smart_pro", "trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/32blit-willy.png"
   },
   {
     "name": "Blips (Brick)",
@@ -1030,18 +802,6 @@
     "download": "https://github.com/joyrider3774/trimui_brick_games/releases/latest/download/formula_1.-.Trimui_Brick.zip",
     "device": ["trimui_brick"],
     "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-formula_1.png"
-  },
-  {
-    "name": "MazeThingie (Brick)",
-    "author": "joyrider3774",
-    "description": "Maze generator and player by joyrider3774, packaged for the TrimUI Brick stock OS. Extract the zip into Apps.",
-    "date": "2025-12-18",
-    "version": "latest",
-    "dependencies": [],
-    "mainfilename": "launch.sh",
-    "download": "https://github.com/joyrider3774/trimui_brick_games/releases/latest/download/mazethingie.-.Trimui_Brick.zip",
-    "device": ["trimui_brick"],
-    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-mazethingie.png"
   },
   {
     "name": "Playdoban (Brick)",
@@ -1150,5 +910,53 @@
     "download": "https://github.com/nlkcodenew/Trimui-GameSync/releases/download/v0.3.1/Trimui-GameSync-v0.3.1.zip",
     "device": ["trimui_brick_pro", "trimui_smart_pro_s"],
     "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/gamesync.png"
+  },
+  {
+    "name": "Calculator",
+    "author": "AleWiccan",
+    "description": "A simple on-screen calculator for the TrimUI Smart Pro, driven from the D-pad. Docs are in Spanish.",
+    "date": "2026-10-31",
+    "version": "Release",
+    "dependencies": [],
+    "mainfilename": "launch.sh",
+    "download": "https://github.com/AleWiccan/TSP-Apps/releases/download/Release/Calculator.zip",
+    "device": ["trimui_smart_pro"],
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/tsp-calculator.png"
+  },
+  {
+    "name": "FTP GUI",
+    "author": "AleWiccan",
+    "description": "Shows the device's IP and starts or stops its FTP server from an on-screen menu, with a screen for setting the root password. The server keeps running after you leave the app. Docs are in Spanish.",
+    "date": "2026-10-31",
+    "version": "ftpgui1",
+    "dependencies": [],
+    "mainfilename": "launch.sh",
+    "download": "https://github.com/AleWiccan/TSP-Apps/releases/download/ftpgui1/FTP-GUI.zip",
+    "device": ["trimui_smart_pro"],
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/tsp-ftpgui.png"
+  },
+  {
+    "name": "Trimui Music",
+    "author": "AleWiccan",
+    "description": "Native music player for the TrimUI Smart Pro: MP3, FLAC, WAV, AAC/M4A, OGG/Opus and more, file browser, lyrics and a spectrum visualizer. Decoders are built in, so nothing else needs installing. Docs are in Spanish.",
+    "date": "2026-10-31",
+    "version": "musicplayer1",
+    "dependencies": [],
+    "mainfilename": "launch.sh",
+    "download": "https://github.com/AleWiccan/TSP-Apps/releases/download/musicplayer1/TrimuiMusic.zip",
+    "device": ["trimui_smart_pro"],
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/tsp-music.png"
+  },
+  {
+    "name": "Xbox Pad BT",
+    "author": "AleWiccan",
+    "description": "Turns the TrimUI Smart Pro into a Bluetooth HID gamepad that pairs with a PC, Mac, Android or Linux device, with no Wi-Fi or PC software. It is a generic HID pad, not an XInput Xbox controller. Docs are in Spanish.",
+    "date": "2026-10-31",
+    "version": "1.4",
+    "dependencies": [],
+    "mainfilename": "launch.sh",
+    "download": "https://github.com/AleWiccan/TSP-Apps/releases/download/GamepadBT1.4/TrimuiXboxPad.zip",
+    "device": ["trimui_smart_pro"],
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/tsp-xboxpad.png"
   }
 ]
