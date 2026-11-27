@@ -8,7 +8,7 @@
 
 Exit status 1 when anything is wrong, so it can gate a pull request.
 """
-import hashlib, io, json, os, re, struct, sys, urllib.request, zipfile
+import hashlib, io, json, os, re, struct, sys, time, urllib.error, urllib.request, zipfile
 from concurrent.futures import ThreadPoolExecutor
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -21,9 +21,18 @@ UA = {"User-Agent": "jukaLang-packages-validate"}
 
 
 def fetch(url, limit=None, timeout=60):
+    """GET with up to three tries: a dropped connection is not a broken package."""
     req = urllib.request.Request(url, headers=dict(UA, **({"Range": f"bytes=0-{limit-1}"} if limit else {})))
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return r.read()
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return r.read()
+        except urllib.error.HTTPError:
+            raise
+        except Exception:
+            if attempt == 2:
+                raise
+            time.sleep(2 * (attempt + 1))
 
 
 def check_entry(e, i, deep):
