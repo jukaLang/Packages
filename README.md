@@ -38,6 +38,15 @@ Optional fields:
 
 Every `download` must be a **direct link to a `.zip` file** (a GitHub release asset such as `…/releases/download/v1.0/App.zip`, or `…/releases/latest/download/App.zip`). The store downloads that URL as-is and unpacks it into its own `packages/` folder, so a link to a repository or a release *page* installs nothing useful. The zip should contain the app folder (with `config.json` and `launch.sh`) either at its top level or under `Apps/`.
 
+### ➕ Adding a package the easy way
+
+```
+python3 scripts/add_package.py https://github.com/<owner>/<repo>/releases/download/<tag>/App.zip \
+    --author <owner> --category games --device trimui_brick --icon-url <pinned raw.githubusercontent.com link>
+```
+
+It downloads the zip, runs the deep checks, takes the name and description from the app's `config.json`, fills in `sha256`, `size` and `homepage`, and appends the entry in the file's exact layout. Add `--dry-run` to only preview it.
+
 ### ✔️ Checking your change
 
 Run `python3 scripts/validate.py` before opening a pull request (add `--deep` to download and inspect every zip: valid archive, safe paths, an app folder with `config.json` and `launch.sh`, aarch64 binaries, and the `sha256`/`size` when listed). The same check runs on every pull request and weekly, so a link that goes dead is flagged.
