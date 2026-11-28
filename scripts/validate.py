@@ -17,6 +17,7 @@ OPTIONAL = {"icon", "category", "homepage", "featured", "sha256", "size", "scree
 DEVICES = {"all", "trimui_smart_pro", "trimui_smart_pro_s", "trimui_brick", "trimui_brick_pro"}
 CATEGORIES = {"games", "emulators", "look", "network", "media", "system", "other"}
 DIRECT = re.compile(r"^https://github\.com/[^/]+/[^/]+/releases/(download/[^/]+|latest/download)/[^/]+\.zip$")
+HOSTED = "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/"
 UA = {"User-Agent": "jukaLang-packages-validate"}
 
 
@@ -71,7 +72,14 @@ def check_entry(e, i, deep):
             errs.append(f"not https: {u}")
             continue
         try:
-            b = fetch(u, 1_000_001)
+            # An icon hosted in this repo is read from the checkout, so a pull request that adds one passes
+            # before the file exists on main.
+            if u.startswith(HOSTED):
+                local = os.path.join(ROOT, "icons", u[len(HOSTED):])
+                with open(local, "rb") as fh:
+                    b = fh.read(1_000_001)
+            else:
+                b = fetch(u, 1_000_001)
             if len(b) > 1_000_000:
                 errs.append(f"image over 1 MB: {u}")
             elif b[:8] != b"\x89PNG\r\n\x1a\n" and b[:3] != b"\xff\xd8\xff" and b[:4] != b"RIFF":

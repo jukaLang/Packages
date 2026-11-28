@@ -93,9 +93,9 @@
     "category": "games",
     "homepage": "https://github.com/ahmadteeb/EmuDrop",
     "featured": true,
+    "screenshots": ["https://raw.githubusercontent.com/ahmadteeb/EmuDrop/a1c4a5994ea0de14edd3210c191a22cf8b15dd7c/screenshots/platforms.png", "https://raw.githubusercontent.com/ahmadteeb/EmuDrop/a1c4a5994ea0de14edd3210c191a22cf8b15dd7c/screenshots/games.png", "https://raw.githubusercontent.com/ahmadteeb/EmuDrop/a1c4a5994ea0de14edd3210c191a22cf8b15dd7c/screenshots/search.png"],
     "sha256": "218b429e19cde3991200c812288e0a59eca239fabd5d7ab4b8ba80d13bf65c4a",
-    "size": 18006076,
-    "screenshots": ["https://raw.githubusercontent.com/ahmadteeb/EmuDrop/a1c4a5994ea0de14edd3210c191a22cf8b15dd7c/screenshots/platforms.png", "https://raw.githubusercontent.com/ahmadteeb/EmuDrop/a1c4a5994ea0de14edd3210c191a22cf8b15dd7c/screenshots/games.png", "https://raw.githubusercontent.com/ahmadteeb/EmuDrop/a1c4a5994ea0de14edd3210c191a22cf8b15dd7c/screenshots/search.png"]
+    "size": 18006076
   },
   {
     "name": "DNS Changer",
@@ -110,9 +110,9 @@
     "icon": "https://raw.githubusercontent.com/ahmadteeb/TSP_DNSChanger/363a8fde3a4cf80023ca48a4f26de36826100fb2/platform/Trimui%20Smart%20Pro/DNSChanger/icon.png",
     "category": "network",
     "homepage": "https://github.com/ahmadteeb/TSP_DNSChanger",
+    "screenshots": ["https://raw.githubusercontent.com/ahmadteeb/TSP_DNSChanger/363a8fde3a4cf80023ca48a4f26de36826100fb2/screenshot.png"],
     "sha256": "21f781a0d30a69e3e35323e57c36aaee08009df6b975b342b74a63ac70fb2211",
-    "size": 10047239,
-    "screenshots": ["https://raw.githubusercontent.com/ahmadteeb/TSP_DNSChanger/363a8fde3a4cf80023ca48a4f26de36826100fb2/screenshot.png"]
+    "size": 10047239
   },
   {
     "name": "BrickTools",
@@ -128,9 +128,9 @@
     "category": "system",
     "homepage": "https://github.com/hugorosario/BrickTools",
     "featured": true,
+    "screenshots": ["https://raw.githubusercontent.com/hugorosario/BrickTools/3e20b67d3e21f82544a790cc5e5a0525249896b0/Screenshots/MainScreen.png", "https://raw.githubusercontent.com/hugorosario/BrickTools/3e20b67d3e21f82544a790cc5e5a0525249896b0/Screenshots/Utilities.png", "https://raw.githubusercontent.com/hugorosario/BrickTools/3e20b67d3e21f82544a790cc5e5a0525249896b0/Screenshots/Network.png"],
     "sha256": "47b302f5ff208d7846260992605a589250bba507be5df4abc4ce45dfb6b89b22",
-    "size": 32474634,
-    "screenshots": ["https://raw.githubusercontent.com/hugorosario/BrickTools/3e20b67d3e21f82544a790cc5e5a0525249896b0/Screenshots/MainScreen.png", "https://raw.githubusercontent.com/hugorosario/BrickTools/3e20b67d3e21f82544a790cc5e5a0525249896b0/Screenshots/Utilities.png", "https://raw.githubusercontent.com/hugorosario/BrickTools/3e20b67d3e21f82544a790cc5e5a0525249896b0/Screenshots/Network.png"]
+    "size": 32474634
   },
   {
     "name": "Grout",
@@ -146,9 +146,9 @@
     "category": "games",
     "homepage": "https://github.com/rommapp/grout",
     "featured": true,
+    "screenshots": ["https://raw.githubusercontent.com/rommapp/grout/0bb35c6060e7caa87fd8693c095b01474e8fc581/.github/resources/user_guide/platforms.png", "https://raw.githubusercontent.com/rommapp/grout/0bb35c6060e7caa87fd8693c095b01474e8fc581/.github/resources/user_guide/games_list.png", "https://raw.githubusercontent.com/rommapp/grout/0bb35c6060e7caa87fd8693c095b01474e8fc581/.github/resources/user_guide/game_details.png"],
     "sha256": "4650d6dcee4b16a15929e7b77b3ea5268f3b6e48be875c7bc13c21dcc40acc0f",
-    "size": 24836861,
-    "screenshots": ["https://raw.githubusercontent.com/rommapp/grout/0bb35c6060e7caa87fd8693c095b01474e8fc581/.github/resources/user_guide/platforms.png", "https://raw.githubusercontent.com/rommapp/grout/0bb35c6060e7caa87fd8693c095b01474e8fc581/.github/resources/user_guide/games_list.png", "https://raw.githubusercontent.com/rommapp/grout/0bb35c6060e7caa87fd8693c095b01474e8fc581/.github/resources/user_guide/game_details.png"]
+    "size": 24836861
   },
   {
     "name": "Trimui Terminal",
@@ -197,9 +197,9 @@
     "icon": "https://raw.githubusercontent.com/ro8inmorgan/LedControl/1c2b413cd0025b08a3389298443ee3a531fa2e3b/icon.png",
     "category": "look",
     "homepage": "https://github.com/ro8inmorgan/LedControl",
+    "screenshots": ["https://raw.githubusercontent.com/ro8inmorgan/LedControl/1c2b413cd0025b08a3389298443ee3a531fa2e3b/screenshot.png"],
     "sha256": "ffe931a405873ab908b5e1478382c40daa561aaee0eeb0b615e5aec9d1e34903",
-    "size": 118269,
-    "screenshots": ["https://raw.githubusercontent.com/ro8inmorgan/LedControl/1c2b413cd0025b08a3389298443ee3a531fa2e3b/screenshot.png"]
+    "size": 118269
   },
   {
     "name": "Trimui Remote",
