@@ -185,6 +185,7 @@ NextUI / MinUI paks. JukaHub turns a pak into a stock-OS app when it installs it
 | **Checkers (Smart Pro)** | Checkers Playdate |
 | **Dynamate (Smart Pro)** | Dynamate Playdate |
 | **Formula 1 G&W (Smart Pro)** | Formula 1 Game & Watch Playdate |
+| **Mazethingie (Smart Pro)** | Mazethingie Playdate |
 | **Playdoban (Smart Pro)** | Playdoban Playdate |
 | **Puztrix (Smart Pro)** | Puztrix Playdate |
 | **Puzzle Land (Smart Pro)** | Puzzle Land Playdate |
@@ -199,6 +200,7 @@ NextUI / MinUI paks. JukaHub turns a pak into a stock-OS app when it installs it
 | **Checkers (Brick)** | Checkers Playdate |
 | **Dynamate (Brick)** | Dynamate Playdate |
 | **Formula 1 G&W (Brick)** | Formula 1 Game & Watch Playdate |
+| **Mazethingie (Brick)** | Mazethingie Playdate |
 | **Playdoban (Brick)** | Playdoban Playdate |
 | **Puztrix (Brick)** | Puztrix Playdate |
 | **Puzzle Land (Brick)** | Puzzle Land Playdate |
