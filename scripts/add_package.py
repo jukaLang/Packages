@@ -63,12 +63,17 @@ def main():
     z = zipfile.ZipFile(io.BytesIO(data))
     cfg_names = sorted((n for n in z.namelist() if n.endswith("config.json")), key=lambda n: n.count("/"))
     cfg = json.loads(z.read(cfg_names[0]).decode("utf-8")) if cfg_names else {}
+    if not cfg:  # a NextUI pak keeps its name and description in pak.json
+        pak_names = sorted((n for n in z.namelist() if n.endswith("pak.json")), key=lambda n: n.count("/"))
+        if pak_names:
+            pj = json.loads(z.read(pak_names[0]).decode("utf-8"))
+            cfg = {"label": pj.get("name"), "description": pj.get("description")}
     name = a.name or cfg.get("label")
     if not name:
-        sys.exit("no label in config.json; pass --name")
+        sys.exit("no label in config.json or pak.json; pass --name")
     desc = a.description or cfg.get("description")
     if not desc:
-        sys.exit("no description in config.json; pass --description")
+        sys.exit("no description in config.json or pak.json; pass --description")
 
     e = {"name": name, "author": a.author, "description": desc,
          "date": a.date or __import__("datetime").date.today().isoformat(), "version": a.version or tag.lstrip("v"),

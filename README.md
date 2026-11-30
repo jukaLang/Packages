@@ -36,7 +36,7 @@ Optional fields:
 
 ### 📥 How a package installs
 
-Every `download` must be a **direct link to a `.zip` file** (a GitHub release asset such as `…/releases/download/v1.0/App.zip`, or `…/releases/latest/download/App.zip`). The store downloads that URL as-is and unpacks it into its own `packages/` folder, so a link to a repository or a release *page* installs nothing useful. The zip should contain the app folder (with `config.json` and `launch.sh`) either at its top level or under `Apps/`.
+Every `download` must be a **direct link to a `.zip` file** (a GitHub release asset such as `…/releases/download/v1.0/App.zip`, or `…/releases/latest/download/App.zip`). The store downloads that URL as-is and unpacks it into its own `packages/` folder, so a link to a repository or a release *page* installs nothing useful. The zip should contain the app folder (with `config.json` and `launch.sh`) either at its top level or under `Apps/`. A NextUI / NX Redux / MinUI pak is accepted too (`pak.json` and `launch.sh` at the top, or a `<Name>.pak` folder, usually under `Tools/tg5040/`); JukaHub wraps it into a stock app on install, so such a package needs a JukaHub with pak support.
 
 ### ➕ Adding a package the easy way
 
@@ -45,7 +45,7 @@ python3 scripts/add_package.py https://github.com/<owner>/<repo>/releases/downlo
     --author <owner> --category games --device trimui_brick --icon-url <pinned raw.githubusercontent.com link>
 ```
 
-It downloads the zip, runs the deep checks, takes the name and description from the app's `config.json`, fills in `sha256`, `size` and `homepage`, and appends the entry in the file's exact layout. Add `--dry-run` to only preview it.
+It downloads the zip, runs the deep checks, takes the name and description from the app's `config.json` (or a pak's `pak.json`), fills in `sha256`, `size` and `homepage`, and appends the entry in the file's exact layout. Add `--dry-run` to only preview it.
 
 ### ✔️ Checking your change
 
@@ -144,6 +144,18 @@ All removal requests will be reviewed by the maintainers before merging.
 | Name | Description |
 |------|-------------|
 | **LED Control** | Controls the LEDs on the TrimUI Brick: L and R switch between lights, D-pad up/down picks a setting, left/right changes its value. Quit with B rather than the power button so the background LED process stops cleanly. Works on stock OS, StockMix/CrossMix and MinUI; includes LCRemove.pak to uninstall. |
+
+---
+
+### josegonzalez
+
+NextUI / MinUI paks. JukaHub turns a pak into a stock-OS app when it installs it (JukaHub's NextUI pak support), so these need a JukaHub that has it. They run with NextUI's launcher variables set and use the programs the pak ships; MIT licensed.
+
+| Name | Description |
+|------|-------------|
+| **Syncthing (NextUI pak)** | Syncthing file sync: start and stop the service and pair devices to keep saves and ROMs in step. Needs Wi-Fi. |
+| **HTTP Filebrowser (NextUI pak)** | Browse and manage the SD card from any browser on your network. Needs Wi-Fi. |
+| **Terminal (NextUI pak)** | A terminal on the handheld, driven by the pad or a USB keyboard. |
 
 ---
 
@@ -252,4 +264,4 @@ All removal requests will be reviewed by the maintainers before merging.
 
 ## 🙏 Credits
 
-Thanks to everyone who builds and maintains these tools, including **djware**, **SneakyTwitch**, **ahmadteeb**, **hugorosario**, **rommapp**, **nlkcodenew**, **ro8inmorgan**, **saivishnu2299**, **matweew**, **joyrider3774**, **AleWiccan**, and the 32Blit game authors credited in each game's source repository ([32blit_trimui](https://github.com/joyrider3774/32blit_trimui)).
+Thanks to everyone who builds and maintains these tools, including **djware**, **SneakyTwitch**, **ahmadteeb**, **hugorosario**, **rommapp**, **nlkcodenew**, **ro8inmorgan**, **saivishnu2299**, **matweew**, **josegonzalez**, **joyrider3774**, **AleWiccan**, and the 32Blit game authors credited in each game's source repository ([32blit_trimui](https://github.com/joyrider3774/32blit_trimui)).
