@@ -1355,5 +1355,50 @@
     "homepage": "https://github.com/matweew/wpe-tsp",
     "sha256": "e3b7f555e5c2f8b7c0e2f459a9f74655481006c757826b6ee8867aedc1b46b1f",
     "size": 146728642
+  },
+  {
+    "name": "Terminal (NextUI pak)",
+    "author": "josegonzalez",
+    "description": "A terminal on the handheld, driven by the pad or a USB keyboard. MIT licensed. Installs through JukaHub's NextUI pak support.",
+    "date": "2026-11-30",
+    "version": "0.10.1",
+    "dependencies": [],
+    "mainfilename": "launch.sh",
+    "download": "https://github.com/josegonzalez/minui-terminal-pak/releases/download/0.10.1/Terminal.pak.zip",
+    "device": ["all"],
+    "category": "system",
+    "homepage": "https://github.com/josegonzalez/minui-terminal-pak",
+    "sha256": "c2e6d9af2bf11c8be33bfaff4157c481369738955d6c7e5cd7ae319398fa0f0f",
+    "size": 798566
+  },
+  {
+    "name": "Syncthing (NextUI pak)",
+    "author": "josegonzalez",
+    "description": "Syncthing file sync as a NextUI pak: start and stop the sync service and pair devices to keep saves and ROMs in step. Needs Wi-Fi. MIT licensed. Installs through JukaHub's NextUI pak support.",
+    "date": "2026-11-30",
+    "version": "0.10.0",
+    "dependencies": [],
+    "mainfilename": "launch.sh",
+    "download": "https://github.com/josegonzalez/minui-syncthing-pak/releases/download/0.10.0/Syncthing.pak.zip",
+    "device": ["all"],
+    "category": "network",
+    "homepage": "https://github.com/josegonzalez/minui-syncthing-pak",
+    "sha256": "6ffdeaf62c67dfc96bbf83b8fb6032c791ce67a1a5e115359209c89c0e620e57",
+    "size": 49288001
+  },
+  {
+    "name": "HTTP Filebrowser (NextUI pak)",
+    "author": "josegonzalez",
+    "description": "Browse and manage the SD card from any browser on your network. Sign in with the username and password you set, or create an anonymous-access file to skip it. Needs Wi-Fi. MIT licensed. Installs through JukaHub's NextUI pak support.",
+    "date": "2026-11-30",
+    "version": "0.10.0",
+    "dependencies": [],
+    "mainfilename": "launch.sh",
+    "download": "https://github.com/josegonzalez/minui-filebrowser-pak/releases/download/0.10.0/HTTP.Filebrowser.pak.zip",
+    "device": ["all"],
+    "category": "network",
+    "homepage": "https://github.com/josegonzalez/minui-filebrowser-pak",
+    "sha256": "112f870cbf3b4efde7754152b7e19944a76224dde902ac74556ac650303c3392",
+    "size": 18088795
   }
 ]

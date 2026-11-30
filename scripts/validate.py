@@ -114,8 +114,10 @@ def inspect_zip(e, data):
         errs.append(f"size {len(data)} does not match listed {e['size']}")
     has_launch = any(x.endswith("launch.sh") for x in names)
     has_cfg = any(x.endswith("config.json") for x in names)
-    if not (has_launch and has_cfg):
-        errs.append("zip has no app folder (config.json + launch.sh)")
+    # A NextUI / NX Redux pak has pak.json instead of config.json; JukaHub turns it into an app on install.
+    has_pak = any(x == "pak.json" or x.endswith(".pak/pak.json") or (x.endswith(".pak/launch.sh")) for x in names)
+    if not (has_launch and (has_cfg or has_pak)):
+        errs.append("zip has no app folder (config.json + launch.sh) and no NextUI pak (pak.json + launch.sh)")
     elf = set()
     for x in names:
         if x.endswith("/") or z.getinfo(x).file_size < 20:
@@ -124,7 +126,9 @@ def inspect_zip(e, data):
             h = f.read(20)
         if h[:4] == b"\x7fELF":
             elf.add(struct.unpack("<H", h[18:20])[0])
-    if elf and elf != {0xB7}:
+    # A pak zip carries bin/<platform> folders for several handhelds (32-bit ARM for the
+    # MinUI family next to aarch64), so a pak only needs the aarch64 build to be there.
+    if elf and (0xB7 not in elf if has_pak else elf != {0xB7}):
         errs.append(f"non-aarch64 binaries in zip (machine ids {sorted(elf)})")
     return errs
 
