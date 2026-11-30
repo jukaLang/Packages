@@ -1400,5 +1400,37 @@
     "homepage": "https://github.com/josegonzalez/minui-filebrowser-pak",
     "sha256": "112f870cbf3b4efde7754152b7e19944a76224dde902ac74556ac650303c3392",
     "size": 18088795
+  },
+  {
+    "name": "Mazethingie (Smart Pro)",
+    "author": "joyrider3774",
+    "description": "Mazethingie Playdate by joyrider3774, packaged for the TrimUI Smart Pro stock OS. Extract the zip into Apps.",
+    "date": "2026-11-30",
+    "version": "1.0",
+    "dependencies": [],
+    "mainfilename": "launch.sh",
+    "download": "https://github.com/joyrider3774/trimui_smart_pro_games/releases/download/v1.0/mazethingie.-.Trimui_Smart_Pro.zip",
+    "device": ["trimui_smart_pro"],
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-mazethingie.png",
+    "category": "games",
+    "homepage": "https://github.com/joyrider3774/trimui_smart_pro_games",
+    "sha256": "5027787e2656502345e7233a6a78018ada4d7dab576525e39ce5100a04367438",
+    "size": 204722
+  },
+  {
+    "name": "Mazethingie (Brick)",
+    "author": "joyrider3774",
+    "description": "Mazethingie Playdate by joyrider3774, packaged for the TrimUI Brick stock OS. Extract the zip into Apps.",
+    "date": "2026-11-30",
+    "version": "1.1",
+    "dependencies": [],
+    "mainfilename": "launch.sh",
+    "download": "https://github.com/joyrider3774/trimui_brick_games/releases/download/v1.1/mazethingie.-.Trimui_Brick.zip",
+    "device": ["trimui_brick"],
+    "icon": "https://raw.githubusercontent.com/jukaLang/Packages/main/icons/jr-brick-mazethingie.png",
+    "category": "games",
+    "homepage": "https://github.com/joyrider3774/trimui_brick_games",
+    "sha256": "d88aff6410adb275fb95f7672bd99e129a87cb95273869f32f74863bab5329ef",
+    "size": 204722
   }
 ]
