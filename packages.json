@@ -1340,5 +1340,20 @@
     "homepage": "https://github.com/saivishnu2299/pocketlab",
     "sha256": "1f8d8a38c321dfb6c2d4d0ad360469d522bb886c93d09945bdd65bba73b62511",
     "size": 247641
+  },
+  {
+    "name": "WPE Browser",
+    "author": "matweew",
+    "description": "Full web browser (WPE WebKit) with GPU rendering, gamepad pointer, on-screen keyboard, USB keyboard/mouse, ad blocking, YouTube via hardware-decoded mpv and WebGL. Large download (about 147 MB, about 300 MB free needed). Needs Wi-Fi; runs on Smart Pro, Brick and Brick Pro.",
+    "date": "2026-11-30",
+    "version": "0.3.2",
+    "dependencies": [],
+    "mainfilename": "launch.sh",
+    "download": "https://github.com/matweew/wpe-tsp/releases/download/v0.3.2/WPE-0.3.2.zip",
+    "device": ["all"],
+    "category": "network",
+    "homepage": "https://github.com/matweew/wpe-tsp",
+    "sha256": "e3b7f555e5c2f8b7c0e2f459a9f74655481006c757826b6ee8867aedc1b46b1f",
+    "size": 146728642
   }
 ]

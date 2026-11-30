@@ -147,6 +147,14 @@ All removal requests will be reviewed by the maintainers before merging.
 
 ---
 
+### matweew
+
+| Name | Description |
+|------|-------------|
+| **WPE Browser** | Full web browser (WPE WebKit) with GPU rendering, gamepad pointer, on-screen keyboard, USB keyboard/mouse, ad blocking, YouTube via hardware-decoded mpv and WebGL. About 147 MB; needs Wi-Fi. MIT licensed. |
+
+---
+
 ### saivishnu2299
 
 | Name | Description |
@@ -244,4 +252,4 @@ All removal requests will be reviewed by the maintainers before merging.
 
 ## 🙏 Credits
 
-Thanks to everyone who builds and maintains these tools, including **djware**, **SneakyTwitch**, **ahmadteeb**, **hugorosario**, **rommapp**, **nlkcodenew**, **ro8inmorgan**, **saivishnu2299**, **joyrider3774**, **AleWiccan**, and the 32Blit game authors credited in each game's source repository ([32blit_trimui](https://github.com/joyrider3774/32blit_trimui)).
+Thanks to everyone who builds and maintains these tools, including **djware**, **SneakyTwitch**, **ahmadteeb**, **hugorosario**, **rommapp**, **nlkcodenew**, **ro8inmorgan**, **saivishnu2299**, **matweew**, **joyrider3774**, **AleWiccan**, and the 32Blit game authors credited in each game's source repository ([32blit_trimui](https://github.com/joyrider3774/32blit_trimui)).
