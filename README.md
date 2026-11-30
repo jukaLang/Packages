@@ -147,6 +147,14 @@ All removal requests will be reviewed by the maintainers before merging.
 
 ---
 
+### saivishnu2299
+
+| Name | Description |
+|------|-------------|
+| **PocketLAB** | Offline space shooter (Starfall), an ESP32 USB board detector and a library for custom mini apps. Built for the Brick Pro on stock firmware (author tested on 1.1.1). MIT licensed. |
+
+---
+
 ### joyrider3774
 
 | Name | Description |
@@ -236,4 +244,4 @@ All removal requests will be reviewed by the maintainers before merging.
 
 ## 🙏 Credits
 
-Thanks to everyone who builds and maintains these tools, including **djware**, **SneakyTwitch**, **ahmadteeb**, **hugorosario**, **rommapp**, **nlkcodenew**, **ro8inmorgan**, **joyrider3774**, **AleWiccan**, and the 32Blit game authors credited in each game's source repository ([32blit_trimui](https://github.com/joyrider3774/32blit_trimui)).
+Thanks to everyone who builds and maintains these tools, including **djware**, **SneakyTwitch**, **ahmadteeb**, **hugorosario**, **rommapp**, **nlkcodenew**, **ro8inmorgan**, **saivishnu2299**, **joyrider3774**, **AleWiccan**, and the 32Blit game authors credited in each game's source repository ([32blit_trimui](https://github.com/joyrider3774/32blit_trimui)).

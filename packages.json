@@ -1325,5 +1325,20 @@
     "featured": true,
     "sha256": "0a177d4a203576d85fb5bb679be37e8be045c9812140d257d6a11ed7e4802134",
     "size": 432130
+  },
+  {
+    "name": "PocketLAB",
+    "author": "saivishnu2299",
+    "description": "Offline space shooter (Starfall) plus an ESP32 USB board detector, and a library for custom mini apps. Built for the Brick Pro on stock firmware (tested by the author on 1.1.1).",
+    "date": "2026-11-30",
+    "version": "1.1.0",
+    "dependencies": [],
+    "mainfilename": "launch.sh",
+    "download": "https://github.com/saivishnu2299/pocketlab/releases/download/v1.1.0/PocketLAB-1.1.0-device.zip",
+    "device": ["trimui_brick_pro"],
+    "category": "games",
+    "homepage": "https://github.com/saivishnu2299/pocketlab",
+    "sha256": "1f8d8a38c321dfb6c2d4d0ad360469d522bb886c93d09945bdd65bba73b62511",
+    "size": 247641
   }
 ]
